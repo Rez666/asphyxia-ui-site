@@ -46,13 +46,15 @@ collections:
               - { name: headline, label: "Headline, first line", widget: string }
               - { name: glitchLine, label: "Headline, glitching second line", widget: string }
               - { name: intro, label: "Intro paragraph", widget: text }
-              - { name: version, label: "Build number", widget: string }
+              - { name: version, widget: hidden }
+              - { name: commit, widget: hidden }
+              - { name: updated, widget: hidden }
               - { name: status, label: "Status", widget: string }
           - name: download
             label: Download
             widget: object
             fields:
-              - { name: url, label: "Download link (must start with https://)", widget: string, pattern: ['^https://', 'Must start with https://'] }
+              - { name: url, label: "Fallback download link", widget: string, pattern: ['^https://', 'Must start with https://'] }
           - name: support
             label: Support section
             widget: object
@@ -68,11 +70,7 @@ collections:
               - { name: youtube, label: "YouTube channel", widget: string, required: false, pattern: ['^(https://.*)?$', 'Must start with https://'] }
               - { name: patreon, label: "Patreon page", widget: string, required: false, pattern: ['^(https://.*)?$', 'Must start with https://'] }
               - { name: paypal, label: "PayPal donation link", widget: string, required: false, pattern: ['^(https://.*)?$', 'Must start with https://'] }
-              - { name: github, label: "GitHub page", widget: string, required: false, pattern: ['^(https://.*)?
-, 'Must start with https://'] }
-              - { name: discordShowcase, label: "Discord invite for #ui-showcase (blank = main invite)", widget: string, required: false, pattern: ['^(https://.*)?
-, 'Must start with https://'] }
-              - { name: discordMods, label: "Discord invite for #community-mods (blank = main invite)", widget: string, required: false, pattern: ['^(https://.*)?
-, 'Must start with https://'] }
-              - { name: discordSupport, label: "Discord invite for #support (blank = main invite)", widget: string, required: false, pattern: ['^(https://.*)?
-, 'Must start with https://'] }
+              - { name: github, label: "GitHub page", widget: string, required: false, pattern: ['^(https://.*)?$', 'Must start with https://'] }
+              - { name: discordShowcase, label: "Discord invite for #ui-showcase (blank = main invite)", widget: string, required: false, pattern: ['^(https://.*)?$', 'Must start with https://'] }
+              - { name: discordMods, label: "Discord invite for #community-mods (blank = main invite)", widget: string, required: false, pattern: ['^(https://.*)?$', 'Must start with https://'] }
+              - { name: discordSupport, label: "Discord invite for #support (blank = main invite)", widget: string, required: false, pattern: ['^(https://.*)?$', 'Must start with https://'] }

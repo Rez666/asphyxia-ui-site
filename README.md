@@ -3,7 +3,7 @@
 A dark, neon-lit custom interface for **WoW Forever**: unit frames (Morph, Norm, Eclipse, Dark Matter), action bars, inventory, damage meter, Raid Control and skinned Blizzard windows.
 
 - **Website:** https://asphyxia-ui.com
-- **Download:** [Asphyxia-UI.zip (latest validated build)](https://github.com/Rez666/asphyxia-ui-site/releases/download/asphyxia-latest/Asphyxia-UI.zip)
+- **Download:** [Latest Asphyxia-UI installer](https://asphyxia-ui.com/#download)
 - **Community and support:** the Asphyxia-UI Discord (link on the website)
 
 ## Install
@@ -39,6 +39,7 @@ Source for asphyxia-ui.com and the public download release.
 - `index.html`: the whole site (no build step)
 - `img/`: banner and unit-frame showcase images
 - `site.json` and `admin/`: site settings, editable at asphyxia-ui.com/admin
+- `build.json` records the public installer version, addon commit, update time and download. Each new validated addon update gets the next numbered alpha. A retry reuses the release for that commit. Publishing a beta requires an explicit release change.
 - `LICENSE` and `THIRD-PARTY-NOTICES.txt`: kept in sync with the addon by its build pipeline
 
 Served by GitHub Pages from the `main` branch.
