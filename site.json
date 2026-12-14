@@ -15,10 +15,10 @@
     "headline": "One interface.",
     "glitchLine": "Built to haunt Azeroth.",
     "intro": "Asphyxia-UI replaces your unit frames, bars, bags, chat, map and Blizzard windows with one dark, neon-lit design: gunmetal panels, cyan-to-pink accents and skull artwork, made only for WoW Forever.",
-    "version": "26.1.164-alpha",
+    "version": "26.1.165-alpha",
     "status": "Active development",
-    "commit": "eeafa2d",
-    "updated": "2026-12-14T02:02:26Z"
+    "commit": "ae95c12",
+    "updated": "2026-12-14T02:21:14Z"
   },
   "download": {
     "url": "https://github.com/Rez666/asphyxia-ui-site/releases/download/asphyxia-latest/Asphyxia-UI.zip"
