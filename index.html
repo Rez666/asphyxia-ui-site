@@ -239,9 +239,11 @@ ul.ticks b{color:var(--ink);font-weight:600}
 /* Frame styles */
 .styles{display:grid;gap:22px}
 .style{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px;align-items:center;padding:18px;border:1px solid var(--line);background:var(--hull)}
-.stage{background:#0d0e24;border:1px solid var(--line);padding:clamp(6px,1.5vw,14px);display:grid;place-items:center;min-width:0;overflow:hidden}
-.stage img{display:block;width:100%;height:auto;max-width:100%;transition:transform .4s}
-.style:hover .stage img{transform:scale(1.03)}
+.stage{background:#0d0e24;border:1px solid var(--line);padding:clamp(6px,1.5vw,14px);min-width:0;overflow:hidden}
+/* Match Asphyxia's stage and visible artwork width, not the transparent file padding. */
+.stage-art{position:relative;width:100%;aspect-ratio:1624 / 773}
+.stage-art img{position:absolute;left:50%;top:50%;display:block;width:var(--art-width,100%);height:auto;max-width:none;transform:translate(var(--art-x,-50%),var(--art-y,-50%)) scale(var(--art-hover,1));transition:transform .4s}
+.style:hover .stage-art img{--art-hover:1.03}
 .style .tag{font:500 11px var(--f-mono);color:var(--cyan);letter-spacing:.16em}
 .style h3{font:700 24px var(--f-display);margin:6px 0 12px}
 .style:nth-child(2) .tag{color:var(--pink)}
@@ -517,7 +519,7 @@ footer a{color:var(--dim)}
       <p class="sub">Pick a unit frame style in <code style="font-family:var(--f-mono);color:var(--cyan)">/asp</code> &gt; Unit Frames. Each one keeps your other settings, so you can switch between them.</p>
       <div class="styles">
         <article class="style">
-          <div class="stage"><img src="img/f-vessel-redhood.webp" alt="Vessel preview with the original illustrated red-hood portrait, name and level header, and full-width power bar" width="1200" height="340" loading="lazy"></div>
+          <div class="stage"><div class="stage-art" style="--art-width:117.380%;--art-x:-50.000%;--art-y:-49.559%"><img src="img/f-vessel-redhood.webp" alt="Vessel preview with the original illustrated red-hood portrait, name and level header, and full-width power bar" width="1200" height="340" loading="lazy"></div></div>
           <div class="style-copy">
             <div class="tag">STYLE 01 · CLASSIC</div>
             <h3>Vessel</h3>
@@ -529,7 +531,7 @@ footer a{color:var(--dim)}
           </div>
         </article>
         <article class="style">
-          <div class="stage"><img src="img/f-asphyxia.webp" alt="Asphyxia player frame preview: a flaming chrome skull, cyan blade wings, a level badge with six accents, and gold health and ice-blue mana values" width="1624" height="773" style="width:100.0%" loading="lazy"></div>
+          <div class="stage"><div class="stage-art"><img src="img/f-asphyxia.webp" alt="Asphyxia player frame preview: a flaming chrome skull, cyan blade wings, a level badge with six accents, and gold health and ice-blue mana values" width="1624" height="773" loading="lazy"></div></div>
           <div class="style-copy">
             <div class="tag">STYLE 02 · SIGNATURE</div>
             <h3>Asphyxia</h3>
@@ -541,7 +543,7 @@ footer a{color:var(--dim)}
           </div>
         </article>
         <article class="style">
-          <div class="stage"><img src="img/f-eclipse-redhood.webp" alt="Eclipse preview with the original illustrated red-hood portrait, bracket rails and inset power bar" width="1200" height="340" loading="lazy"></div>
+          <div class="stage"><div class="stage-art" style="--art-width:111.349%;--art-x:-50.083%;--art-y:-52.206%"><img src="img/f-eclipse-redhood.webp" alt="Eclipse preview with the original illustrated red-hood portrait, bracket rails and inset power bar" width="1200" height="340" loading="lazy"></div></div>
           <div class="style-copy">
             <div class="tag">STYLE 03 · CLEAN</div>
             <h3>Eclipse</h3>
@@ -553,7 +555,7 @@ footer a{color:var(--dim)}
           </div>
         </article>
         <article class="style">
-          <div class="stage"><img src="img/f-darkmatter-redhood.webp" alt="Dark Matter preview with the original illustrated red-hood portrait, circular mana ring, and gradient accents" width="1200" height="340" loading="lazy"></div>
+          <div class="stage"><div class="stage-art" style="--art-width:129.226%;--art-x:-50.500%;--art-y:-47.647%"><img src="img/f-darkmatter-redhood.webp" alt="Dark Matter preview with the original illustrated red-hood portrait, circular mana ring, and gradient accents" width="1200" height="340" loading="lazy"></div></div>
           <div class="style-copy">
             <div class="tag">STYLE 04 · ALPHA</div>
             <h3>Dark Matter</h3>
