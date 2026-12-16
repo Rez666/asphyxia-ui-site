@@ -307,10 +307,13 @@ ul.ticks b{color:var(--ink);font-weight:600}
 @media(max-width:620px){.donation-card{padding:16px}.donation-card strong{font-size:23px}.donation-card p{font-size:14px}}
 
 /* Schemes */
-.schemes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.schemes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .scheme{appearance:none;border:1px solid var(--line);background:var(--hull);color:var(--ink);padding:0;cursor:pointer;text-align:left;font:inherit;min-width:0}
-.scheme .sw{height:84px;background:linear-gradient(135deg,var(--s1),var(--s2) 60%,var(--s3))}
-.scheme span{display:block;padding:10px 12px;font:600 13px var(--f-display);letter-spacing:.08em;text-transform:uppercase}
+.scheme .sw{display:flex;align-items:center;justify-content:center;height:68px;background:var(--scheme-base);border-bottom:1px solid var(--line)}
+.scheme .sw::after{content:"";width:calc(100% - 24px);height:24px;background:var(--scheme-gradient);border:1px solid rgba(234,244,255,.25)}
+.scheme .scheme-name{display:block;padding:10px 12px;font:600 14px var(--f-display);letter-spacing:.04em;overflow-wrap:anywhere}
+.scheme .scheme-badge{display:inline-block;margin:0 12px 8px;padding:3px 6px;border:1px solid #62547c;color:#e0cef9;font:500 10px var(--f-mono);line-height:1.2}
+.scheme:focus-visible{outline:2px solid #f2edff;outline-offset:3px}
 .scheme[aria-pressed="true"]{border-color:var(--cyan);box-shadow:0 0 0 1px var(--cyan),0 0 24px -6px var(--cyan)}
 .note{font:400 12px var(--f-mono);color:var(--dim);margin-top:14px}
 
@@ -584,19 +587,22 @@ footer a{color:var(--dim)}
       <p class="note">Vessel, Eclipse and Dark Matter combine in-game character portraits with rendered Asphyxia-UI frame artwork.</p>
     </section>
 
-    <section id="schemes">
+    <section id="schemes" aria-labelledby="schemes-title">
       <div class="eyebrow">// Color schemes</div>
-      <h2 class="title">Six hulls to choose from</h2>
-      <p class="sub">Every panel, border and accent follows the scheme you pick in <code style="font-family:var(--f-mono);color:var(--cyan)">/asp</code>. Tap one to tint this page.</p>
+      <h2 class="title" id="schemes-title">Nine colors for your interface</h2>
+      <p class="sub">Asphyxia (Nebula) is the default for fresh installs. Pick a scheme here to preview its accents on the site, or change it in <code style="font-family:var(--f-mono);color:var(--cyan)">/asp</code> in game.</p>
       <div class="schemes" role="group" aria-label="Color scheme preview">
-        <button class="scheme" style="--s1:#2b3038;--s2:#5c6673;--s3:#22e4ff" data-a="#22e4ff" data-b="#ff2bd6" aria-pressed="true" id="sch-gunmetal"><div class="sw"></div><span>Gunmetal</span></button>
-        <button class="scheme" style="--s1:#120d2a;--s2:#3a3470;--s3:#8f7bff" data-a="#8f7bff" data-b="#22e4ff" aria-pressed="false" id="sch-void"><div class="sw"></div><span>Void Steel</span></button>
-        <button class="scheme" style="--s1:#050507;--s2:#1b1b22;--s3:#c9c9d6" data-a="#d9d9e8" data-b="#ff2bd6" aria-pressed="false" id="sch-obsidian"><div class="sw"></div><span>Obsidian</span></button>
-        <button class="scheme" style="--s1:#2a1a14;--s2:#5a3426;--s3:#ff7a2e" data-a="#ff8a3d" data-b="#ff2bd6" aria-pressed="false" id="sch-ember"><div class="sw"></div><span>Ember Steel</span></button>
-        <button class="scheme" style="--s1:#2a2216;--s2:#6b5434;--s3:#e8b765" data-a="#e8b765" data-b="#ff6a3d" aria-pressed="false" id="sch-burnished"><div class="sw"></div><span>Burnished</span></button>
-        <button class="scheme" style="--s1:#1b0b2e;--s2:#6a1f8a;--s3:#ff2bd6" data-a="#ff4fe0" data-b="#22e4ff" aria-pressed="false" id="sch-nebula"><div class="sw"></div><span>Nebula</span></button>
+        <button type="button" class="scheme" style="--scheme-base:#1A121D;--scheme-gradient:linear-gradient(90deg,#674087,#8262BD,#92D3E9,#DB9166)" data-a="#bca9ff" data-b="#DB9166" aria-pressed="false" id="sch-nebula"><span class="sw" aria-hidden="true"></span><span class="scheme-name">Asphyxia (Nebula)</span><span class="scheme-badge">Installer default</span></button>
+        <button type="button" class="scheme" style="--scheme-base:#030406;--scheme-gradient:linear-gradient(90deg,#2ee6ff,#ff40b8)" data-a="#2ee6ff" data-b="#ff40b8" aria-pressed="false" id="sch-classic"><span class="sw" aria-hidden="true"></span><span class="scheme-name">Asphyxia Classic</span></button>
+        <button type="button" class="scheme" style="--scheme-base:#141719;--scheme-gradient:linear-gradient(90deg,#41474A,#747B7D,#C0C7C8)" data-a="#a8b4b8" data-b="#C0C7C8" aria-pressed="false" id="sch-gunmetal"><span class="sw" aria-hidden="true"></span><span class="scheme-name">Gunmetal</span></button>
+        <button type="button" class="scheme" style="--scheme-base:#040508;--scheme-gradient:linear-gradient(90deg,#7aa6e6,#a891d6)" data-a="#7aa6e6" data-b="#a891d6" aria-pressed="false" id="sch-void"><span class="sw" aria-hidden="true"></span><span class="scheme-name">Void Steel</span></button>
+        <button type="button" class="scheme" style="--scheme-base:#070303;--scheme-gradient:linear-gradient(90deg,#e04d1f,#ffab4a)" data-a="#ff935d" data-b="#ffab4a" aria-pressed="false" id="sch-ember"><span class="sw" aria-hidden="true"></span><span class="scheme-name">Ember Steel</span></button>
+        <button type="button" class="scheme" style="--scheme-base:#060503;--scheme-gradient:linear-gradient(90deg,#a36e38,#ebbf75)" data-a="#a36e38" data-b="#ebbf75" aria-pressed="false" id="sch-burnished"><span class="sw" aria-hidden="true"></span><span class="scheme-name">Burnished</span></button>
+        <button type="button" class="scheme" style="--scheme-base:#020509;--scheme-gradient:linear-gradient(90deg,#2966af,#1eb8d9)" data-a="#77bbff" data-b="#1eb8d9" aria-pressed="false" id="sch-abyssal"><span class="sw" aria-hidden="true"></span><span class="scheme-name">Abyssal Tide</span></button>
+        <button type="button" class="scheme" style="--scheme-base:#030706;--scheme-gradient:linear-gradient(90deg,#b4eda8,#80dbea)" data-a="#b4eda8" data-b="#80dbea" aria-pressed="false" id="sch-toxic"><span class="sw" aria-hidden="true"></span><span class="scheme-name">Toxic Halo</span></button>
+        <button type="button" class="scheme" style="--scheme-base:#020304;--scheme-gradient:linear-gradient(90deg,#525963,#adb8c2)" data-a="#a8b4c0" data-b="#adb8c2" aria-pressed="false" id="sch-orion"><span class="sw" aria-hidden="true"></span><span class="scheme-name">Orion</span></button>
       </div>
-      <p class="note">Swatches are a web preview of each scheme's mood, not exact in-game values.</p>
+      <p class="note">The swatches use the in-game gradients. Website accents are adjusted for readability; previewing a scheme doesn’t change your in-game profile.</p>
     </section>
 
     <section id="commands">
@@ -776,11 +782,11 @@ footer a{color:var(--dim)}
 
   /* Scheme tint */
   var btns=document.querySelectorAll('.scheme');
-  function pick(b){btns.forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false');});
+  function pick(b){root.dataset.palettePreview=b.id;btns.forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false');});
     root.style.setProperty('--cyan',b.dataset.a);root.style.setProperty('--pink',b.dataset.b);
     try{localStorage.setItem('asp-scheme',b.id);}catch(e){}}
   btns.forEach(function(b){b.addEventListener('click',function(){pick(b);});});
-  try{var saved=localStorage.getItem('asp-scheme');if(saved&&document.getElementById(saved))pick(document.getElementById(saved));}catch(e){}
+  try{var saved=localStorage.getItem('asp-scheme');var savedButton=saved&&document.getElementById(saved);if(savedButton&&savedButton.classList.contains('scheme'))pick(savedButton);}catch(e){}
 
   /* Copy */
   document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){
@@ -836,8 +842,8 @@ footer a{color:var(--dim)}
     var logo=img(b.logo);if(logo){$('cfg-logo').src=logo;$('cfg-logo').hidden=false}
     var banner=img(b.banner);if(banner){$('cfg-banner').src=banner;var sc=$('hero-screen');if(sc){sc.style.setProperty('--banner','url("'+banner+'")');if(banner!=='img/banner.webp')sc.classList.add('custom-art')}}
     if(typeof b.siteTitle==='string'&&b.siteTitle.trim())document.title=b.siteTitle.trim();
-    var root=document.documentElement,saved=null;try{saved=localStorage.getItem('asp-scheme')}catch(e){}
-    if(!saved||saved==='sch-gunmetal'){
+    var root=document.documentElement;
+    if(!root.dataset.palettePreview){
       if(color(col.accentA))root.style.setProperty('--cyan',color(col.accentA));
       if(color(col.accentB))root.style.setProperty('--pink',color(col.accentB));}
     if(color(col.background)){root.style.setProperty('--void',color(col.background));document.body.style.background=color(col.background)}
