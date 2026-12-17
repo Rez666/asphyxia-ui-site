@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Asphyxia-UI: a dark, neon-lit custom interface for WoW Forever. Unit frames, action bars, inventory, damage meter and skinned Blizzard windows.">
+<meta name="description" content="A free custom UI for WoW Forever with built-in quest maps, searchable bags, raid tools, and four unit-frame layouts.">
 <meta property="og:title" content="Asphyxia-UI">
-<meta property="og:description" content="A dark, neon-lit custom interface built for WoW Forever.">
+<meta property="og:description" content="A darker look for WoW Forever, with quest maps, searchable bags, raid tools, and more built in.">
 <meta property="og:image" content="img/banner.webp">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Asphyxia-UI</title>
@@ -268,6 +268,14 @@ ul.ticks b{color:var(--ink);font-weight:600}
 .dc-note{font:400 12px/1.5 var(--f-mono);color:var(--dim)}
 .dc-alt{margin-top:18px}
 .dc-alt a{color:var(--cyan)}
+#built-in{scroll-margin-top:85px}
+.tool-card figure{margin:14px 0}
+.tool-card figure a{display:block;border:1px solid var(--line);background:var(--void);height:clamp(145px,19vw,200px);overflow:hidden}
+.tool-card figure a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.tool-card figure img{display:block;width:100%;height:100%;object-fit:contain}
+.tool-card figcaption{color:var(--dim);font-size:.85rem;margin-top:6px}
+.sys p a{color:var(--cyan);text-decoration:underline}
+
 @media (max-width:900px){.dc-grid{grid-template-columns:minmax(0,1fr)}}
 
 /* Support links */
@@ -432,7 +440,8 @@ footer a{color:var(--dim)}
   <div class="wrap">
     <a class="brand" href="#top"><img id="cfg-logo" alt="" hidden><span id="cfg-logo-text">ASPHYXIA</span><b id="cfg-logo-accent">//UI</b></a>
     <ul>
-      <li><a href="#systems">Systems</a></li>
+      <li><a href="#systems">UI features</a></li>
+      <li><a href="#built-in">Built-in tools</a></li>
       <li><a href="#frames">Frames</a></li>
       <li><a href="#schemes">Schemes</a></li>
       <li><a href="#commands">Commands</a></li>
@@ -488,10 +497,11 @@ footer a{color:var(--dim)}
     <div class="pitch">
       <div>
         <div class="boot" id="boot">&gt; initializing interface…</div>
-        <h1><span id="cfg-headline">One interface.</span><br><span class="glitch" id="cfg-glitch" data-text="Built to haunt Azeroth.">Built to haunt Azeroth.</span></h1>
-        <p class="lede" id="cfg-intro">Asphyxia-UI replaces your unit frames, bars, bags, chat, map and Blizzard windows with one dark, neon-lit design: gunmetal panels, cyan-to-pink accents and skull artwork, made only for WoW Forever.</p>
+        <h1><span id="cfg-headline">A custom UI for</span><br><span class="glitch" id="cfg-glitch" data-text="WoW Forever.">WoW Forever.</span></h1>
+        <p class="lede" id="cfg-intro">Give WoW Forever a darker look with skull artwork, gunmetal panels, and gradient accents that follow your theme. Quest maps, searchable bags, raid controls, and more are already built in. Pick a layout, then make it yours.</p>
         <div class="ctas">
-          <a class="btn ghost" href="#systems">See what's inside</a>
+          <a class="btn js-dl" href="https://github.com/Rez666/asphyxia-ui-site/releases/download/asphyxia-latest/Asphyxia-UI.zip">Download Asphyxia-UI</a>
+          <a class="btn ghost" href="#built-in">See what’s built in</a>
         </div>
       </div>
       <aside class="readout" aria-label="Build status">
@@ -511,29 +521,53 @@ footer a{color:var(--dim)}
   </div>
 
   <div class="ticker" aria-hidden="true"><div>
-    <span>Unit frames</span><span>Action bars</span><span>Nameplates</span><span>Inventory</span><span>Asphyxia-DPS</span><span>Raid Control</span><span>Armory</span><span>Map &amp; Quest Log</span><span>Movers</span><span>Skin engine</span>
-    <span>Unit frames</span><span>Action bars</span><span>Nameplates</span><span>Inventory</span><span>Asphyxia-DPS</span><span>Raid Control</span><span>Armory</span><span>Map &amp; Quest Log</span><span>Movers</span><span>Skin engine</span>
+    <span>Unit frames</span><span>Action bars</span><span>Nameplates</span><span>Inventory</span><span>Damage meter</span><span>Raid Control</span><span>Armory</span><span>Odyssey</span><span>Movers</span><span>Skin engine</span>
+    <span>Unit frames</span><span>Action bars</span><span>Nameplates</span><span>Inventory</span><span>Damage meter</span><span>Raid Control</span><span>Armory</span><span>Odyssey</span><span>Movers</span><span>Skin engine</span>
   </div></div>
 
   <div class="wrap">
-    <section id="systems">
-      <div class="eyebrow">// Systems online</div>
-      <h2 class="title">Every corner of the screen, one design</h2>
-      <p class="sub">From the health bar under your thumb to the profession window you open once a week, everything shares the same surfaces, fonts and accents.</p>
+    <section id="built-in" aria-labelledby="built-in-title">
+      <div class="eyebrow">// Built in</div>
+      <h2 class="title" id="built-in-title">What you can skip installing separately</h2>
+      <p class="sub">Start with one download. Try these tools before adding another bag manager, quest tracker, or meter. Keep the extras you actually use.</p>
       <div class="grid">
-        <article class="sys"><div class="tag">UNIT FRAMES</div><h3>Four frame styles</h3><p>Player, target, focus, pet, party, raid, boss and arena frames in four styles: skull-art Asphyxia, minimalist Vessel, clean Eclipse, or Dark Matter with its power ring.</p></article>
-        <article class="sys"><div class="tag">COMBAT</div><h3>Bars &amp; nameplates</h3><p>Configurable action bars with fading and geometry controls, plus nameplates, cast bars, auras and tooltips tuned for fights.</p></article>
-        <article class="sys"><div class="tag">INVENTORY</div><h3>Unified bags</h3><p>Built in-house: category headings, search, favorites, quality accents and a two-click Sell gray that never touches favorites.</p></article>
-        <article class="sys"><div class="tag">METER</div><h3>Asphyxia-DPS</h3><p>A themed face for WoW Forever's native damage meter, with compact and split layouts and class icons. Toggle with <code>/adps</code>.</p></article>
-        <article class="sys"><div class="tag">RAID</div><h3>Raid Control</h3><p>Target markers, a marker wheel, ready-check display and pull and break timers, ready when you lead.</p></article>
-        <article class="sys"><div class="tag">SKIN ENGINE</div><h3>Blizzard windows</h3><p>The map, quest log, professions, flight map, mail and more pick up Asphyxia panels and Ironclad type automatically.</p></article>
+        <article class="sys tool-card">
+          <div class="tag">QUESTING</div><h3>Odyssey</h3>
+          <figure><a href="img/tool-odyssey.webp" aria-label="Open the full Odyssey map screenshot"><img src="img/tool-odyssey.webp" width="738" height="490" alt="Un’Goro Crater quest map with colored quest pins and shaded objective areas" loading="lazy" decoding="async"></a><figcaption>In game: quest markers and objective areas.</figcaption></figure>
+          <p>See quest pickups, objectives, and turn-ins on the map. Follow numbered stops or ask the guide what’s nearby. You don’t need Questie installed to use it. Map coverage and route suggestions are still being tested.</p>
+          <p><a href="https://github.com/Rez666/Asphyxia-UI/blob/main/Docs/QuestGuide.md">Odyssey guide</a> · <a href="https://github.com/Rez666/Asphyxia-UI/blob/main/Modules/QuestData/Atlas-LICENSE-DATA.txt">Quest data sources</a></p>
+        </article>
+        <article class="sys tool-card">
+          <div class="tag">INVENTORY</div><h3>Bags &amp; Bank</h3>
+          <figure><a href="img/tool-bags.webp" aria-label="Open the full bag screenshot"><img src="img/tool-bags.webp" width="354" height="215" alt="Asphyxia-UI bag grid with item icons, stack counts, and space reserved for empty slots" loading="lazy" decoding="async"></a><figcaption>In game: a single searchable bag grid.</figcaption></figure>
+          <p>Search your bags, switch between a single grid and categories, and preview your bank away from a banker. Favorite items to protect them from <b>Sell gray</b>, which asks before selling at a vendor.</p>
+        </article>
+        <article class="sys tool-card">
+          <div class="tag">GROUP PLAY</div><h3>Party, raid &amp; Raid Control</h3>
+          <figure><a href="img/tool-raid.webp" aria-label="Open the full Group Builder screenshot"><img src="img/tool-raid.webp" width="831" height="335" alt="Group Builder displaying 40 sample raid frames in five rows" loading="lazy" decoding="async"></a><figcaption>In-game Group Builder preview with a sample raid.</figcaption></figure>
+          <p>Pick a DPS, tank, or healer setup, then preview your frames with Group Builder. Raid Control handles markers, ready checks, and pull and break timers. Keep your boss-mod addon for encounter alerts.</p>
+        </article>
+        <article class="sys"><div class="tag">COMBAT STATS</div><h3>Damage meter</h3><p>Open WoW Forever’s built-in meter in a compact or split window with class icons. If the native breakdowns are all you use, you don’t need a separate meter. Type <code>/adps</code> to toggle it.</p></article>
+        <article class="sys"><div class="tag">NAVIGATION</div><h3>Wayfinder</h3><p>Keep your zone, heading, and coordinates in view without a separate coordinates addon. Find it under <b>World → Wayfinder</b> in <code>/asp</code>.</p></article>
+        <article class="sys"><div class="tag">GEAR</div><h3>Armory &amp; Inspect</h3><p>See equipment, item levels, enchants, gems, and durability alongside a 3D model. Your character and inspect windows use the same layout, so the details are where you expect them.</p></article>
+      </div>
+    </section>
+
+    <section id="systems">
+      <div class="eyebrow">// The interface</div>
+      <h2 class="title">Set up your screen the way you play</h2>
+      <p class="sub">Choose a layout in the installer to get started. Open <code>/asp</code> when you want to move things around or change the details.</p>
+      <div class="grid">
+        <article class="sys"><div class="tag">UNIT FRAMES</div><h3>Four frame styles</h3><p>Go with the flaming skull or pick something quieter. Adjust portraits, health and power bars, text, and indicators for your player and target frames.</p></article>
+        <article class="sys"><div class="tag">COMBAT</div><h3>Bars &amp; nameplates</h3><p>Set up your action bars with the rows, spacing, and visibility you want. Tune nameplates, cast bars, and auras from the same settings panel.</p></article>
+        <article class="sys"><div class="tag">WINDOWS</div><h3>A consistent look</h3><p>Chat, the Dashboard, and supported Blizzard windows share the same dark panels and theme accents. The game still handles the original actions and data.</p></article>
       </div>
     </section>
 
     <section id="frames">
       <div class="eyebrow">// Frame styles</div>
-      <h2 class="title">Four ways to wear it</h2>
-      <p class="sub">Pick a unit frame style in <code style="font-family:var(--f-mono);color:var(--cyan)">/asp</code> &gt; Unit Frames. Each one keeps your other settings, so you can switch between them.</p>
+      <h2 class="title">Pick your unit frames</h2>
+      <p class="sub">Pick a unit frame style in <code style="font-family:var(--f-mono);color:var(--cyan)">/asp</code> &gt; Unit Frames. Use the previews to compare shapes and see where the portraits and power bars sit.</p>
       <div class="styles">
         <article class="style">
           <div class="stage"><div class="stage-art" style="--art-width:117.380%;--art-x:-50.000%;--art-y:-49.559%"><img src="img/f-vessel-redhood.webp" alt="Vessel preview with the original illustrated red-hood portrait, name and level header, and full-width power bar" width="1200" height="340" loading="lazy"></div></div>
@@ -589,8 +623,8 @@ footer a{color:var(--dim)}
 
     <section id="schemes" aria-labelledby="schemes-title">
       <div class="eyebrow">// Color schemes</div>
-      <h2 class="title" id="schemes-title">Nine colors for your interface</h2>
-      <p class="sub">Asphyxia (Nebula) is the default for fresh installs. Pick a scheme here to preview its accents on the site, or change it in <code style="font-family:var(--f-mono);color:var(--cyan)">/asp</code> in game.</p>
+      <h2 class="title" id="schemes-title">Find your color scheme</h2>
+      <p class="sub">Asphyxia (Nebula) is the default for fresh installs. Try the swatches here, or choose a theme in <code style="font-family:var(--f-mono);color:var(--cyan)">/asp</code> in game.</p>
       <div class="schemes" role="group" aria-label="Color scheme preview">
         <button type="button" class="scheme" style="--scheme-base:#1A121D;--scheme-gradient:linear-gradient(90deg,#674087,#8262BD,#92D3E9,#DB9166)" data-a="#bca9ff" data-b="#DB9166" aria-pressed="false" id="sch-nebula"><span class="sw" aria-hidden="true"></span><span class="scheme-name">Asphyxia (Nebula)</span><span class="scheme-badge">Installer default</span></button>
         <button type="button" class="scheme" style="--scheme-base:#030406;--scheme-gradient:linear-gradient(90deg,#2ee6ff,#ff40b8)" data-a="#2ee6ff" data-b="#ff40b8" aria-pressed="false" id="sch-classic"><span class="sw" aria-hidden="true"></span><span class="scheme-name">Asphyxia Classic</span></button>
@@ -612,7 +646,8 @@ footer a{color:var(--dim)}
       <div class="term">
         <div class="term-head"><i></i><i></i>ASPHYXIA://CHAT</div>
         <div class="cmd"><code>/asp</code><span>Open the main configuration</span><button class="copy" data-c="/asp">COPY</button></div>
-        <div class="cmd"><code>/aspinstall</code><span>Run the guided installer</span><button class="copy" data-c="/aspinstall">COPY</button></div>
+        <div class="cmd"><code>/aspinstall</code><span>Open the setup wizard</span><button class="copy" data-c="/aspinstall">COPY</button></div>
+        <div class="cmd"><code>/asp route</code><span>See nearby quest stops in Odyssey</span><button class="copy" data-c="/asp route">COPY</button></div>
         <div class="cmd"><code>/aspbags</code><span>Toggle the bag window</span><button class="copy" data-c="/aspbags">COPY</button></div>
         <div class="cmd"><code>/adps</code><span>Toggle the damage meter</span><button class="copy" data-c="/adps">COPY</button></div>
         <div class="cmd"><code>/aspdps config</code><span>Damage-meter settings</span><button class="copy" data-c="/aspdps config">COPY</button></div>
@@ -636,7 +671,7 @@ footer a{color:var(--dim)}
     <section id="community">
       <div class="eyebrow">// Community</div>
       <h2 class="title">Share your setup on Discord</h2>
-      <p class="sub">The Asphyxia-UI community lives on Discord. Post your screenshots, share your own edited version of the UI, or get help. Moderators keep it clean.</p>
+      <p class="sub">Show us how you’ve set up your UI, ask a question, or share a change you made. Discord is where we talk through what’s working and what needs fixing.</p>
       <div class="dc-live" id="dc-live" hidden><span class="dc-dot"></span><b id="dc-online">0</b> online · <b id="dc-members">0</b> members on the Asphyxia-UI Discord</div>
       <div class="dc-grid">
         <article class="dc-card">
@@ -660,7 +695,7 @@ footer a{color:var(--dim)}
         <article class="dc-card">
           <div class="dc-head"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg><span class="tag">#support</span></div>
           <h3>Get help</h3>
-          <p>Stuck or found a bug? Ask in support with your build number (type <code style="font-family:var(--f-mono);color:var(--cyan)">/asp</code> to see it) and a screenshot.</p>
+          <p>Found a bug? Include what <code>/asp build</code> prints and the steps that trigger it. A screenshot or the first line of the Lua error helps.</p>
           <a class="btn dc-link" data-dc="support">Ask for help</a>
         </article>
       </div>
@@ -669,8 +704,8 @@ footer a{color:var(--dim)}
 
     <section id="support">
       <div class="eyebrow">// Support the project</div>
-      <h2 class="title" id="cfg-support-title">Keep the skull burning</h2>
-      <p class="sub" id="cfg-support-text">Asphyxia-UI is free. Join the community, watch the build videos, or chip in to keep development going.</p>
+      <h2 class="title" id="cfg-support-title">Support Asphyxia-UI</h2>
+      <p class="sub" id="cfg-support-text">Asphyxia-UI is free to download. If you like what you’re playing with, share your setup on Discord, watch the builds on YouTube, or chip in through PayPal.</p>
       <div class="donation-card" id="cfg-paypal-card" hidden>
         <strong>Support Asphyxia-UI</strong>
         <p>A one-time donation helps keep updates coming.</p>
@@ -686,8 +721,8 @@ footer a{color:var(--dim)}
     </section>
 
     <div class="final" id="download">
-      <h2>Ready to suit up?</h2>
-      <p>Grab the latest validated build. It's packaged automatically from every change that passes testing.</p>
+      <h2>Try Asphyxia-UI</h2>
+      <p>Download the latest packaged alpha for WoW Forever. Use the ZIP below rather than GitHub’s source ZIP. In-game testing is still ongoing.</p>
       <a class="btn js-dl" href="https://github.com/Rez666/asphyxia-ui-site/releases/download/asphyxia-latest/Asphyxia-UI.zip">Download Asphyxia-UI</a>
     </div>
 
