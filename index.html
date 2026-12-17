@@ -268,7 +268,11 @@ ul.ticks b{color:var(--ink);font-weight:600}
 .dc-note{font:400 12px/1.5 var(--f-mono);color:var(--dim)}
 .dc-alt{margin-top:18px}
 .dc-alt a{color:var(--cyan)}
-#built-in{scroll-margin-top:85px}
+#built-in,#damage-meter,#class-icons{scroll-margin-top:85px}
+.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-bottom:20px}
+.feature-card h3{font-size:clamp(25px,3vw,34px)}
+.feature-card figure a{background:radial-gradient(ellipse at 50% 40%,var(--hull-2),var(--void))}
+@media (max-width:700px){.feature-grid{grid-template-columns:minmax(0,1fr)}}
 .tool-card figure{margin:14px 0}
 .tool-card figure a{display:block;border:1px solid var(--line);background:var(--void);height:clamp(145px,19vw,200px);overflow:hidden}
 .tool-card figure a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
@@ -440,7 +444,6 @@ footer a{color:var(--dim)}
   <div class="wrap">
     <a class="brand" href="#top"><img id="cfg-logo" alt="" hidden><span id="cfg-logo-text">ASPHYXIA</span><b id="cfg-logo-accent">//UI</b></a>
     <ul>
-      <li><a href="#systems">UI features</a></li>
       <li><a href="#built-in">Built-in tools</a></li>
       <li><a href="#frames">Frames</a></li>
       <li><a href="#schemes">Schemes</a></li>
@@ -528,8 +531,21 @@ footer a{color:var(--dim)}
     <section id="built-in" aria-labelledby="built-in-title">
       <div class="eyebrow">// Built in</div>
       <h2 class="title" id="built-in-title">What you can skip installing separately</h2>
-      <p class="sub">Start with one download. Try these tools before adding another bag manager, quest tracker, or meter. Keep the extras you actually use.</p>
-      <div class="grid">
+      <p class="sub">See the damage meter and class icons up close, then check out the quest map, bags, and other tools included in the same download.</p>
+      <div class="feature-grid">
+        <article class="sys tool-card feature-card" id="damage-meter">
+          <div class="tag">COMBAT STATS</div><h3>Damage meter</h3>
+          <figure><a href="img/feature-damage-meter.webp" aria-label="Open the in-game damage meter screenshot"><img src="img/feature-damage-meter.webp" width="308" height="132" alt="Asphyxia-UI damage meter in game, with a class icon, damage row, metric and session controls, and a totals footer" loading="lazy" decoding="async"></a><figcaption>In-game damage meter with the name hidden.</figcaption></figure>
+          <p>See damage and healing without installing a separate meter. Keep one window on screen, or use split view to watch damage and healing side by side. Choose the metric and session, then use the class icons to tell players apart.</p>
+          <p>It uses WoW Forever’s own combat data. Open it with <code>/adps</code> and set it up with <code>/aspdps config</code>.</p>
+        </article>
+        <article class="sys tool-card feature-card" id="class-icons">
+          <div class="tag">CUSTOM ARTWORK</div><h3>Five class-icon packs</h3>
+          <figure><a href="img/feature-class-icons.webp" aria-label="Open the comparison of all five class-icon packs"><img src="img/feature-class-icons.webp" width="850" height="382" alt="Actual Asphyxia class artwork comparing Warrior, Mage, and Warlock icons across Packs A through E" loading="lazy" decoding="async"></a><figcaption>Warrior, Mage, and Warlock shown in Packs A through E.</figcaption></figure>
+          <p>Pick the crests you like, from Pack A’s detailed emblems to Pack E’s cleaner shapes. Set a global pack or adjust the icons on supported frames. You can resize and reposition them without moving the rest of the frame.</p>
+        </article>
+      </div>
+      <div class="grid support-tools">
         <article class="sys tool-card">
           <div class="tag">QUESTING</div><h3>Odyssey</h3>
           <figure><a href="img/tool-odyssey.webp" aria-label="Open the full Odyssey map screenshot"><img src="img/tool-odyssey.webp" width="738" height="490" alt="Un’Goro Crater quest map with colored quest pins and shaded objective areas" loading="lazy" decoding="async"></a><figcaption>In game: quest markers and objective areas.</figcaption></figure>
@@ -541,25 +557,8 @@ footer a{color:var(--dim)}
           <figure><a href="img/tool-bags.webp" aria-label="Open the full bag screenshot"><img src="img/tool-bags.webp" width="354" height="215" alt="Asphyxia-UI bag grid with item icons, stack counts, and space reserved for empty slots" loading="lazy" decoding="async"></a><figcaption>In game: a single searchable bag grid.</figcaption></figure>
           <p>Search your bags, switch between a single grid and categories, and preview your bank away from a banker. Favorite items to protect them from <b>Sell gray</b>, which asks before selling at a vendor.</p>
         </article>
-        <article class="sys tool-card">
-          <div class="tag">GROUP PLAY</div><h3>Party, raid &amp; Raid Control</h3>
-          <figure><a href="img/tool-raid-layout.svg" aria-label="Open the full compact raid layout diagram"><img src="img/tool-raid-layout.svg" width="620" height="300" alt="Compact 10-player raid layout diagram: five players per subgroup with no vertical gap, thin resource bars, and separate main tank, off tank, and main assist frames above" loading="lazy" decoding="async"></a><figcaption>Layout diagram: the current compact 10-player preset. Live frames can show 3D portraits.</figcaption></figure>
-          <p>The compact raid presets pack five players into each row with no vertical gaps. Raid and assignment frames have thin mana or energy bars. Use Group Builder to preview them. Raid Control handles markers, ready checks, and timers; keep your boss mod for encounter alerts.</p>
-        </article>
-        <article class="sys"><div class="tag">COMBAT STATS</div><h3>Damage meter</h3><p>Open WoW Forever’s built-in meter in a compact or split window with class icons. If the native breakdowns are all you use, you don’t need a separate meter. Type <code>/adps</code> to toggle it.</p></article>
         <article class="sys"><div class="tag">NAVIGATION</div><h3>Wayfinder</h3><p>Keep your zone, heading, and coordinates in view without a separate coordinates addon. Find it under <b>World → Wayfinder</b> in <code>/asp</code>.</p></article>
         <article class="sys"><div class="tag">GEAR</div><h3>Armory &amp; Inspect</h3><p>See equipment, item levels, enchants, gems, and durability alongside a 3D model. Your character and inspect windows use the same layout, so the details are where you expect them.</p></article>
-      </div>
-    </section>
-
-    <section id="systems">
-      <div class="eyebrow">// The interface</div>
-      <h2 class="title">Set up your screen the way you play</h2>
-      <p class="sub">Choose a layout in the installer to get started. Open <code>/asp</code> when you want to move things around or change the details.</p>
-      <div class="grid">
-        <article class="sys"><div class="tag">UNIT FRAMES</div><h3>Four frame styles</h3><p>Go with the flaming skull or pick something quieter. Adjust portraits, health and power bars, text, and indicators for your player and target frames.</p></article>
-        <article class="sys"><div class="tag">COMBAT</div><h3>Bars &amp; nameplates</h3><p>Set up your action bars with the rows, spacing, and visibility you want. Tune nameplates, cast bars, and auras from the same settings panel.</p></article>
-        <article class="sys"><div class="tag">WINDOWS</div><h3>A consistent look</h3><p>Chat, the Dashboard, and supported Blizzard windows share the same dark panels and theme accents. The game still handles the original actions and data.</p></article>
       </div>
     </section>
 
