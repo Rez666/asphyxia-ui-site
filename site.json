@@ -15,10 +15,10 @@
     "headline": "A custom UI for",
     "glitchLine": "WoW Forever.",
     "intro": "Give WoW Forever a darker look with skull artwork, gunmetal panels, and gradient accents that follow your theme. Quest maps, searchable bags, raid controls, and more are already built in. Pick a layout, then make it yours.",
-    "version": "26.1.209-alpha",
+    "version": "26.1.210-alpha",
     "status": "Active development",
-    "commit": "a987e36",
-    "updated": "2026-12-17T07:51:18Z"
+    "commit": "436c4bc",
+    "updated": "2026-12-18T12:15:41Z"
   },
   "download": {
     "url": "https://github.com/Rez666/asphyxia-ui-site/releases/download/asphyxia-latest/Asphyxia-UI.zip"
