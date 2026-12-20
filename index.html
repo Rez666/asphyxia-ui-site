@@ -766,7 +766,191 @@ footer a{color:var(--dim)}
 @media(min-width:761px){
  #built-in .tools-compact > .sys.shape-meter{padding-right:6%;padding-bottom:24px}
 }
-</style></head>
+</style><style>
+/* Asphyxia: printed sheets float above the existing animated night sky. */
+:root{--news:#e9d5a9;--news-lift:#f3e6c7;--news-pink:#e3cbcd;--news-blue:#d4dbe0;--news-ink:#211b27;--print-muted:#483b42}
+.paper-leaf{
+ --sheet:var(--news);--tear:polygon(0% 7px,2% 7px,4% 8px,6% 3px,8% 8px,10% 10px,12% 2px,14% 7px,16% 2px,18% 8px,20% 10px,22% 9px,24% 7px,26% 9px,28% 2px,30% 0px,32% 1px,34% 0px,36% 3px,38% 0px,40% 7px,42% 7px,44% 3px,46% 3px,48% 4px,50% 0px,52% 1px,54% 10px,56% 6px,58% 1px,60% 4px,62% 3px,64% 4px,66% 1px,68% 1px,70% 1px,72% 6px,74% 0px,76% 0px,78% 3px,80% 7px,82% 6px,84% 1px,86% 10px,88% 10px,90% 5px,92% 4px,94% 0px,96% 1px,98% 3px,100% 1px,100% calc(100% - 0px),98% calc(100% - 11px),96% calc(100% - 2px),94% calc(100% - 6px),92% calc(100% - 5px),90% calc(100% - 1px),88% calc(100% - 4px),86% calc(100% - 3px),84% calc(100% - 9px),82% calc(100% - 6px),80% calc(100% - 6px),78% calc(100% - 0px),76% calc(100% - 3px),74% calc(100% - 10px),72% calc(100% - 1px),70% calc(100% - 4px),68% calc(100% - 6px),66% calc(100% - 9px),64% calc(100% - 0px),62% calc(100% - 8px),60% calc(100% - 5px),58% calc(100% - 11px),56% calc(100% - 8px),54% calc(100% - 4px),52% calc(100% - 7px),50% calc(100% - 10px),48% calc(100% - 7px),46% calc(100% - 10px),44% calc(100% - 8px),42% calc(100% - 9px),40% calc(100% - 5px),38% calc(100% - 12px),36% calc(100% - 9px),34% calc(100% - 3px),32% calc(100% - 0px),30% calc(100% - 8px),28% calc(100% - 9px),26% calc(100% - 10px),24% calc(100% - 10px),22% calc(100% - 6px),20% calc(100% - 0px),18% calc(100% - 12px),16% calc(100% - 1px),14% calc(100% - 4px),12% calc(100% - 1px),10% calc(100% - 9px),8% calc(100% - 7px),6% calc(100% - 2px),4% calc(100% - 9px),2% calc(100% - 7px),0% calc(100% - 8px));
+ position:relative;isolation:isolate;
+ padding:clamp(25px,3vw,43px) clamp(15px,3.35vw,49px) !important;
+ margin:20px auto; background:none!important;border:0!important;box-shadow:none!important;
+ color:var(--news-ink);max-width:100%;overflow:visible!important;
+}
+.paper-leaf::before,.paper-leaf::after{content:"";position:absolute;pointer-events:none;inset:0;clip-path:var(--tear);width:auto;height:auto;filter:none}
+.paper-leaf::after{z-index:-2;background:#09080d;transform:translate(4px,5px);opacity:.93}
+.paper-leaf::before{
+ z-index:-1;transform:none;
+ background:
+ radial-gradient(ellipse at 21% 12%,#fff4d77a,transparent 46%),
+ radial-gradient(ellipse at 94% 80%,#965b3a2a,transparent 44%),
+ radial-gradient(#3f2a3824 .55px,transparent 1.1px) 0 0/5px 5px,
+ var(--sheet);
+}
+.paper-leaf:nth-child(even){--tear:polygon(0% 8px,2% 5px,4% 9px,6% 1px,8% 5px,10% 6px,12% 0px,14% 7px,16% 3px,18% 5px,20% 7px,22% 9px,24% 6px,26% 3px,28% 2px,30% 6px,32% 6px,34% 10px,36% 8px,38% 8px,40% 6px,42% 4px,44% 3px,46% 7px,48% 2px,50% 4px,52% 4px,54% 10px,56% 6px,58% 1px,60% 5px,62% 4px,64% 5px,66% 1px,68% 6px,70% 6px,72% 10px,74% 7px,76% 9px,78% 2px,80% 10px,82% 10px,84% 10px,86% 0px,88% 0px,90% 6px,92% 2px,94% 2px,96% 0px,98% 0px,100% 10px,100% calc(100% - 4px),98% calc(100% - 12px),96% calc(100% - 0px),94% calc(100% - 4px),92% calc(100% - 6px),90% calc(100% - 8px),88% calc(100% - 6px),86% calc(100% - 12px),84% calc(100% - 4px),82% calc(100% - 3px),80% calc(100% - 11px),78% calc(100% - 5px),76% calc(100% - 10px),74% calc(100% - 4px),72% calc(100% - 6px),70% calc(100% - 10px),68% calc(100% - 2px),66% calc(100% - 8px),64% calc(100% - 12px),62% calc(100% - 2px),60% calc(100% - 2px),58% calc(100% - 11px),56% calc(100% - 9px),54% calc(100% - 7px),52% calc(100% - 9px),50% calc(100% - 12px),48% calc(100% - 12px),46% calc(100% - 8px),44% calc(100% - 6px),42% calc(100% - 8px),40% calc(100% - 4px),38% calc(100% - 10px),36% calc(100% - 3px),34% calc(100% - 9px),32% calc(100% - 10px),30% calc(100% - 12px),28% calc(100% - 3px),26% calc(100% - 7px),24% calc(100% - 11px),22% calc(100% - 8px),20% calc(100% - 5px),18% calc(100% - 1px),16% calc(100% - 12px),14% calc(100% - 10px),12% calc(100% - 1px),10% calc(100% - 0px),8% calc(100% - 6px),6% calc(100% - 8px),4% calc(100% - 4px),2% calc(100% - 9px),0% calc(100% - 1px));--sheet:var(--news-lift)}
+main>.hero.paper-leaf{width:calc(100% - 40px);max-width:1180px;margin-top:22px}
+.hero.paper-leaf .pitch{margin:0;gap:clamp(15px,5vw,70px)}
+.hero.paper-leaf .pitch>div{min-width:0}
+.hero.paper-leaf h1,.hero.paper-leaf h1 .glitch{color:var(--news-ink)}
+.hero.paper-leaf h1 .glitch{text-shadow:2px 3px 0 #bd4f80}
+.hero.paper-leaf .lede,.hero.paper-leaf .boot{color:#392c3b}
+.hero.paper-leaf .readout{background:#222230;box-shadow:4px 5px 0 #8b624e}
+.nav{background:#1d1722;border-bottom:2px solid #a58373}
+.nav .brand{color:#f4e3c5}
+.nav .links a,.nav .nav-links a{color:#eee0c9}
+.paper-leaf .strip-chapter{color:#514055}
+.paper-leaf .strip-chapter span{color:#8e234f}
+.paper-leaf .sub,.paper-leaf .note,.paper-leaf .dc-alt{color:var(--print-muted)}
+.paper-leaf .sub code,.paper-leaf .note code{color:#533582!important}
+.paper-leaf .title{
+ display:table;color:var(--news-ink);background:#f7c353;
+ padding:5px 12px;font:950 italic clamp(24px,3.5vw,38px)/1.08 system-ui,sans-serif;letter-spacing:-.035em;text-transform:uppercase;
+ border:2px solid var(--news-ink);box-shadow:3px 4px 0 #633853;transform:skew(-6deg);text-shadow:none;margin:0 0 11px;
+}
+#schemes{--sheet:#e7d0be}#commands{--sheet:#e1ccaa}#install{--sheet:#eddfb8}#community{--sheet:#d2d8d1}
+#frames .title,#community .title{background:#e8aac8}
+#schemes .title{background:#d3cef5}
+#commands .title{background:#c5e2e4}
+#frames .style{color:#f3ecfa}
+#frames .style .frame-brief,#frames .style .frame-details{color:#c8d6ee}
+#frames .note{margin-bottom:0}
+#schemes .schemes{gap:10px}
+#schemes .scheme{
+ border:2px solid #271f2b;background:#fbebc8;color:#251e29;box-shadow:3px 3px 0 #755367;
+ transform:translateZ(0);transition:transform .18s ease,box-shadow .18s ease;
+}
+#schemes .scheme .sw{height:clamp(38px,6vw,62px);border-color:#211a27}
+#schemes .scheme .scheme-badge{color:#522149;border-color:#784063;background:#f3d2d7}
+#schemes .scheme:hover,#schemes .scheme:focus-visible,#schemes .scheme[aria-pressed="true"]{
+ transform:translateY(-2px);box-shadow:4px 5px 0 #5e264e;outline:2px solid #6e2958;outline-offset:0
+}
+#commands .term{border:3px solid #2b2330;box-shadow:4px 5px 0 #6f4b54;background:#211d2e}
+#commands .term-head{background:#b7d5d2;color:#201b28;border-bottom:2px solid #302438;font-weight:900}
+#commands .cmd span{color:#e6dcef}
+#commands .cmd code{color:#a9f1f4}
+#commands .copy{background:#f3db9f;color:#211c2e;border:1px solid #30222c}
+#commands .copy:hover,#commands .copy:focus-visible{background:#fed27b}
+#install ol.steps{gap:10px;margin-top:9px}
+#install ol.steps li{
+ border:2px solid #2c2331;background:#f9edcd;color:#392d3c;box-shadow:3px 3px 0 #7c5067;padding:44px 12px 13px
+}
+#install ol.steps li:nth-child(2n){background:#f0dce2}
+#install ol.steps li::before{top:7px;left:8px;padding:0 6px;background:#e5a8c2;color:#281f32;border:1px solid #36263e;transform:rotate(-4deg)}
+#install ol.steps b,#install ol.steps code{color:#241e2b}
+#install .paper-dialogue{
+ position:relative;background:#e8f1e9;color:#1f2331;border:2px solid #24252d;border-radius:19px;
+ box-shadow:4px 4px 0 #6f5567;margin:18px 0 11px
+}
+#install .paper-dialogue::after{content:"";position:absolute;left:28px;bottom:-9px;width:16px;height:16px;background:#e8f1e9;border:2px solid #24252d;border-top:0;border-left:0;transform:rotate(44deg);pointer-events:none}
+#install .setup-help h3,#install .setup-help p{color:#292239}
+#install .setup-help .btn{background:#f7d476;color:#271e25;box-shadow:2px 3px 0 #514255;clip-path:none;border:2px solid #30243a;text-transform:none;letter-spacing:.01em}
+#community .dc-grid{gap:12px;align-items:stretch}
+#community .dc-card{background:#f4e2b8;border:2px solid #272030;box-shadow:4px 4px 0 #624259;padding:15px 14px}
+#community .dc-card:nth-child(2){background:#eed6d9}#community .dc-card:nth-child(3){background:#dce6f2}
+#community .dc-card h3{color:#2b2034;font:850 italic 20px/1.15 system-ui,sans-serif}
+#community .dc-card p,#community .dc-note{color:#382e44}
+#community .dc-card .tag,#community .dc-alt a{color:#512755}
+#community .dc-card .btn{background:#352647;color:#fff1d6;border:1px solid #282132;text-transform:none;letter-spacing:.015em;clip-path:none}
+#community .dc-live{margin:0 0 9px;background:#272035;border-color:#4f445b;color:#efe2f7}
+#community .dc-note{margin-bottom:0}
+#release-console.paper-leaf{--sheet:#e7c49c;max-width:100%;margin:24px auto}
+#release-console .console-meta{background:#2c2637;color:#fff0d2;padding:9px 12px;border:2px solid #221c2d}
+#release-console .console-label,#release-console .console-channel{color:#fae4c3}
+#release-console .console-actions{grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);gap:12px}
+#release-console .console-actions section{
+ background:#221c2c;border:2px solid #281c2d;padding:15px 12px;
+ box-shadow:4px 5px 0 #794f59;width:100%;max-width:unset;align-self:stretch
+}
+#release-console .console-actions #support{background:#352631}
+#release-console .console-actions #download h2{font:950 italic clamp(23px,3.15vw,41px)/1.1 system-ui,sans-serif;color:#fce4b3;text-transform:uppercase;letter-spacing:-.04em}
+#release-console .console-actions #support h2{color:#ffe2a1}
+#release-console .console-foot,#release-console .console-foot a{color:#452b47}
+#release-console .download-button{border:2px solid #0d1723;box-shadow:3px 3px 0 #15131b;background:linear-gradient(105deg,#eaaed9,#efdeae 50%,#a9dfe2)}
+footer.paper-leaf{--sheet:#d9b581;color:#442a3b;display:flex;gap:9px 12px;margin-bottom:28px}
+footer.paper-leaf a{color:#4e2853}
+.paper-end{font:850 italic 11px/1.3 system-ui,sans-serif;letter-spacing:.1em;color:#f6dfbb;background:#3a2940;padding:4px 8px;border:1px solid #291b2d;align-self:flex-start}
+@media(prefers-reduced-motion:no-preference){
+ @keyframes paper-settle{from{transform:translateY(4px) rotate(.25deg)}to{transform:none}}
+ .paper-leaf.comic-seen::before{animation:paper-settle .48s cubic-bezier(.2,.7,.27,1) both}
+}
+@media(max-width:700px){
+ .paper-leaf{margin:15px auto}
+ main>.hero.paper-leaf{width:calc(100% - 24px)}
+ .hero.paper-leaf .readout{justify-self:start}
+ #install ol.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #release-console .console-actions{grid-template-columns:1fr}
+ #community .dc-grid{grid-template-columns:1fr}
+ .paper-leaf .title{margin-left:3px}
+}
+</style>
+<style>
+/* Brayer dots, inter-panel gutters and balloons are CSS/inline vector, not borrowed artwork. */
+#built-in .tools-compact{
+ background:#faf0d4;border:4px solid #1e1720;padding:7px;gap:13px;box-shadow:4px 4px 0 #6a4c55
+}
+#built-in .tools-compact .sys.shape-box:not(.dialogue){
+ --ink-dots:#1b15305e;position:relative;color:#221a27;
+ background:
+ radial-gradient(circle,var(--ink-dots) 1.05px,transparent 1.32px) 0 0/6px 6px,
+ conic-gradient(from 4deg at 65% 55%,var(--wash) 0deg 18deg,var(--pop) 18deg 39deg,var(--wash) 39deg 62deg,var(--pop) 62deg 85deg,var(--wash) 85deg 110deg,var(--pop) 110deg 135deg,var(--wash) 135deg 160deg,var(--pop) 160deg 184deg,var(--wash) 184deg 206deg,var(--pop) 206deg 231deg,var(--wash) 231deg 254deg,var(--pop) 254deg 279deg,var(--wash) 279deg 304deg,var(--pop) 304deg 333deg,var(--wash) 333deg);
+}
+#built-in .tools-compact .shape-odyssey{--pop:#66d5e3;--wash:#acede9}
+#built-in .tools-compact .shape-meter{--pop:#e486ae;--wash:#ffc1cf}
+#built-in .tools-compact .shape-bags{--pop:#e8a451;--wash:#f9da84}
+#built-in .tools-compact .shape-packs{--pop:#aab2e2;--wash:#c4c9ef}
+#built-in .tools-compact .shape-box .shape-ink polygon{stroke:#17131e;stroke-width:4;stroke-linejoin:round}
+#built-in .tools-compact .shape-box::before{display:none}
+#built-in .tools-compact .shape-box h3{
+ padding:4px 11px;background:#fff8e7;color:#211922;border:3px solid #191521;
+ box-shadow:3px 3px 0 #302230;font-size:clamp(17px,1.9vw,27px);transform:skew(-6deg) rotate(-1deg);margin-bottom:10px
+}
+#built-in .tools-compact .shape-box figure{background:#272439;border:3px solid #17131e;padding:4px}
+#built-in .tools-compact .shape-box figure a{background:#171926;box-shadow:none;border:0}
+#built-in .tools-compact .shape-box figure figcaption{color:#f8eee3;padding:3px 5px}
+#built-in .tools-compact .shape-box p{background:#fff5dc;color:#271e2d;border:1px solid #241d25;padding:6px 8px}
+#built-in .tools-compact .shape-box a{color:#212b73}
+#built-in .tools-compact .shape-box code{background:#271c2e;color:#fff0d5}
+#built-in .chapter-sticker{
+ top:8px;right:9%;transform:rotate(4deg);background:#fff3cd;color:#a82640;
+ text-shadow:1px 0 #361a2b;font-weight:1000;filter:drop-shadow(1px 2px 0 #1b151f)
+}
+#built-in .tools-compact .shape-meter .meter-key span{color:#29192d;background:#fff3da;border:2px solid #2c182b}
+#built-in .tools-compact .shape-meter .meter-key b{color:#941d57}
+#built-in .tools-compact .shape-packs .pack-heading>a{color:#211649;background:#fff3e4;border:1px solid #1e1527;padding:4px 7px}
+#built-in .tools-compact .shape-packs .pack-table th{background:#201e31;color:#fff0dc}
+#built-in .tools-compact .sys.dialogue{
+ isolation:isolate;border:0;box-shadow:none;background:transparent;min-height:108px;
+ padding:15px 7% 29px;color:#171421;position:relative
+}
+#built-in .tools-compact .sys.dialogue::after,#built-in .tools-compact .sys.dialogue::before{display:none}
+#built-in .dialogue .thinking-cloud,#built-in .dialogue .speech-ink{position:absolute;inset:0;width:100%;height:100%;z-index:-1;overflow:visible;pointer-events:none}
+#built-in .dialogue svg path,#built-in .dialogue svg ellipse{fill:#fff9e9;stroke:#191420;stroke-width:3.65}
+#built-in .dialogue .thinking-cloud path,#built-in .dialogue .thinking-cloud ellipse{fill:#fff6ee}
+#built-in .tools-compact .sys.dialogue h3{font:950 italic 19px/1.08 system-ui,sans-serif}
+#built-in .tools-compact .sys.dialogue p{font:550 14px/1.37 system-ui,sans-serif}
+#frames .styles{border:4px solid #1c1622;background:#faf0d4;padding:7px;gap:10px}
+#frames .style{border:3px solid #1b1722}
+#frames .style:nth-child(1) .style-copy h3{background:#e9add2}
+#frames .style:nth-child(2) .style-copy h3{background:#f7d674}
+#frames .style:nth-child(3) .style-copy h3{background:#a8e4e6}
+#frames .style:nth-child(4) .style-copy h3{background:#d1bfeb}
+#community .dc-grid{background:#f9eccb;border:3px solid #1e1927;padding:8px}
+#community .dc-card{border:3px solid #1f1623;box-shadow:none;background:radial-gradient(#65413945 .9px,transparent 1.2px) 0 0/5px 5px,#f9da85}
+#community .dc-card:nth-child(2){background:radial-gradient(#65413945 .9px,transparent 1.2px) 0 0/5px 5px,#f2adce}
+#community .dc-card:nth-child(3){background:radial-gradient(#65413945 .9px,transparent 1.2px) 0 0/5px 5px,#addae7}
+#community .dc-card p{background:#fff3da;border:1px solid #662c43;padding:6px;border-radius:8px}
+#community .dc-card .dc-note{background:none;border:0;padding:0}
+#release-console .console-actions{border:4px solid #251c26;padding:8px;background:#fae7b9}
+#release-console .console-actions #support{background:radial-gradient(#c878484a .8px,transparent 1.2px) 0 0/5px 5px,#3a2534;border:3px solid #261b29;box-shadow:none}
+#release-console .console-actions #download{background:radial-gradient(#7591bd42 .8px,transparent 1.2px) 0 0/5px 5px,#262437;border:3px solid #201a2d;box-shadow:none}
+@media(max-width:760px){
+ #built-in .tools-compact{padding:4px;gap:8px}
+ #built-in .tools-compact .sys.dialogue{padding:14px 7% 26px}
+ #built-in .tools-compact .sys.dialogue p{font-size:13px}
+ #built-in .tools-compact .shape-box figure{padding:2px}
+ #built-in .tools-compact .shape-box h3{font-size:17px;max-width:82%}
+}
+</style>
+</head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
 <div class="grain" aria-hidden="true"></div>
@@ -827,7 +1011,7 @@ footer a{color:var(--dim)}
       <div class="telemetry" aria-hidden="true"><span>SIGNAL <b id="fx-signal">98</b>%</span><span>CORE <b>STABLE</b></span><span>BUILD <b id="fx-build">—</b></span></div>
     </div>
   </div>
-  <div class="wrap hero">
+  <div class="wrap hero paper-leaf">
     <div class="pitch">
       <div>
         <div class="boot" id="boot">&gt; initializing interface…</div>
@@ -859,7 +1043,7 @@ footer a{color:var(--dim)}
   </div></div>
 
   <div class="wrap">
-    <section id="built-in" aria-labelledby="built-in-title">
+    <section id="built-in" aria-labelledby="built-in-title" class="paper-leaf">
       <div class="eyebrow">// Features</div>
       <div class="strip-chapter" aria-hidden="true">01<span> / </span>THE TOOLKIT</div><h2 class="title" id="built-in-title">Built-In Addons</h2>
       <p class="sub">See the damage meter and class icons up close, then check out the quest map, bags, and other tools included in the same download.</p>
@@ -877,13 +1061,13 @@ footer a{color:var(--dim)}
           <div class="tag">INVENTORY</div><h3>Bags &amp; Bank</h3>
           <figure><a href="img/tool-bags.webp" aria-label="Open the full bag screenshot"><img src="img/tool-bags.webp" width="354" height="215" alt="Asphyxia-UI bag grid with item icons, stack counts, and space reserved for empty slots" loading="lazy" decoding="async"></a><figcaption>In game: a single searchable bag grid.</figcaption></figure>
           <p>Search your bags, switch between a single grid and categories, and preview your bank away from a banker. Favorite items to protect them from <b>Sell gray</b>, which asks before selling at a vendor.</p>
-        </article><article class="sys dialogue dialogue-left"><div class="tag">NAVIGATION</div><h3>Wayfinder</h3><p>Keep your zone, heading, and coordinates in view without a separate coordinates addon. Find it under <b>World → Wayfinder</b> in <code>/asp</code>.</p></article><article class="sys dialogue dialogue-right"><div class="tag">GEAR</div><h3>Armory &amp; Inspect</h3><p>See equipment, item levels, enchants, gems, and durability alongside a 3D model. Your character and inspect windows use the same layout, so the details are where you expect them.</p></article><article class="sys shape-box shape-packs tool-card" id="class-icons"><svg class="shape-ink" aria-hidden="true" focusable="false" viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="2.5,0.6 99.5,0.6 99.5,90 97.4,99.4 0.5,99.4 0.5,11" vector-effect="non-scaling-stroke"/></svg>
+        </article><article class="sys dialogue dialogue-left"><svg class="speech-ink" aria-hidden="true" focusable="false" viewBox="0 0 1000 210" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M18 55 Q30 12 122 7 Q490 -2 874 7 Q965 8 980 43 Q1000 105 969 144 Q946 173 865 174 L210 174 L148 204 L154 175 Q42 174 18 140 Q0 106 18 55Z"/></svg><div class="tag">NAVIGATION</div><h3>Wayfinder</h3><p>Keep your zone, heading, and coordinates in view without a separate coordinates addon. Find it under <b>World → Wayfinder</b> in <code>/asp</code>.</p></article><article class="sys dialogue dialogue-right"><svg class="thinking-cloud" aria-hidden="true" focusable="false" viewBox="0 0 1000 210" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M80 168 Q6 174 17 123 Q-4 89 43 70 Q33 25 106 24 Q130 4 170 22 Q222 2 265 18 Q321 0 364 19 Q425 0 477 18 Q536 2 588 20 Q641 0 687 23 Q741 8 783 23 Q845 4 875 34 Q948 20 951 63 Q1007 80 978 118 Q998 157 936 170 Q929 192 866 179 Q818 204 775 181 Q717 202 671 180 Q622 202 568 185 Q521 205 470 184 Q411 206 362 183 Q314 204 262 184 Q199 205 157 181 Q104 202 80 168 Z"/><ellipse vector-effect="non-scaling-stroke" cx="851" cy="198" rx="15" ry="6"/><ellipse vector-effect="non-scaling-stroke" cx="892" cy="205" rx="9" ry="4"/></svg><div class="tag">GEAR</div><h3>Armory &amp; Inspect</h3><p>See equipment, item levels, enchants, gems, and durability alongside a 3D model. Your character and inspect windows use the same layout, so the details are where you expect them.</p></article><article class="sys shape-box shape-packs tool-card" id="class-icons"><svg class="shape-ink" aria-hidden="true" focusable="false" viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="2.5,0.6 99.5,0.6 99.5,90 97.4,99.4 0.5,99.4 0.5,11" vector-effect="non-scaling-stroke"/></svg>
 <div class="pack-heading"><div><h3>Class icon packs</h3><p>Compare the same three classes across all five packs.</p></div><a href="img/feature-class-icons.webp">Open full artwork ↗</a></div>
 <table class="pack-table" aria-label="Class icon pack artwork comparison"><thead><tr><th scope="col">Class</th><th scope="col"><span>Pack </span>A</th><th scope="col"><span>Pack </span>B</th><th scope="col"><span>Pack </span>C</th><th scope="col"><span>Pack </span>D</th><th scope="col"><span>Pack </span>E</th></tr></thead><tbody><tr><th scope="row">Warrior</th><td><svg class="pack-icon" role="img" aria-label="Warrior, Pack A" width="88" height="81" viewBox="93 47 88 81"><image href="img/feature-class-icons.webp" width="850" height="382"/></svg></td><td><svg class="pack-icon" role="img" aria-label="Warrior, Pack B" width="88" height="81" viewBox="237 47 88 81"><image href="img/feature-class-icons.webp" width="850" height="382"/></svg></td><td><svg class="pack-icon" role="img" aria-label="Warrior, Pack C" width="88" height="81" viewBox="381 47 88 81"><image href="img/feature-class-icons.webp" width="850" height="382"/></svg></td><td><svg class="pack-icon" role="img" aria-label="Warrior, Pack D" width="88" height="81" viewBox="525 47 88 81"><image href="img/feature-class-icons.webp" width="850" height="382"/></svg></td><td><svg class="pack-icon" role="img" aria-label="Warrior, Pack E" width="88" height="81" viewBox="669 47 88 81"><image href="img/feature-class-icons.webp" width="850" height="382"/></svg></td></tr><tr><th scope="row">Mage</th><td><svg class="pack-icon" role="img" aria-label="Mage, Pack A" width="88" height="81" viewBox="93 155 88 81"><image href="img/feature-class-icons.webp" width="850" height="382"/></svg></td><td><svg class="pack-icon" role="img" aria-label="Mage, Pack B" width="88" height="81" viewBox="237 155 88 81"><image href="img/feature-class-icons.webp" width="850" height="382"/></svg></td><td><svg class="pack-icon" role="img" aria-label="Mage, Pack C" width="88" height="81" viewBox="381 155 88 81"><image href="img/feature-class-icons.webp" width="850" height="382"/></svg></td><td><svg class="pack-icon" role="img" aria-label="Mage, Pack D" width="88" height="81" viewBox="525 155 88 81"><image href="img/feature-class-icons.webp" width="850" height="382"/></svg></td><td><svg class="pack-icon" role="img" aria-label="Mage, Pack E" width="88" height="81" viewBox="669 155 88 81"><image href="img/feature-class-icons.webp" width="850" height="382"/></svg></td></tr><tr><th scope="row">Warlock</th><td><svg class="pack-icon" role="img" aria-label="Warlock, Pack A" width="88" height="81" viewBox="93 262 88 81"><image href="img/feature-class-icons.webp" width="850" height="382"/></svg></td><td><svg class="pack-icon" role="img" aria-label="Warlock, Pack B" width="88" height="81" viewBox="237 262 88 81"><image href="img/feature-class-icons.webp" width="850" height="382"/></svg></td><td><svg class="pack-icon" role="img" aria-label="Warlock, Pack C" width="88" height="81" viewBox="381 262 88 81"><image href="img/feature-class-icons.webp" width="850" height="382"/></svg></td><td><svg class="pack-icon" role="img" aria-label="Warlock, Pack D" width="88" height="81" viewBox="525 262 88 81"><image href="img/feature-class-icons.webp" width="850" height="382"/></svg></td><td><svg class="pack-icon" role="img" aria-label="Warlock, Pack E" width="88" height="81" viewBox="669 262 88 81"><image href="img/feature-class-icons.webp" width="850" height="382"/></svg></td></tr></tbody></table>
 <p class="pack-foot">Set one pack for the whole UI, or choose separately on supported frames.</p></article></div>
 </section>
 
-    <section id="frames">
+    <section id="frames" class="paper-leaf">
       <div class="eyebrow">// Frame styles</div>
       <div class="strip-chapter" aria-hidden="true">02<span> / </span>THE LINEUP</div><h2 class="title">Pick your unit frames</h2>
       <p class="sub">Pick a unit frame style in <code style="font-family:var(--f-mono);color:var(--cyan)">/asp</code> &gt; Unit Frames. Use the previews to compare shapes and see where the portraits and power bars sit.</p>
@@ -940,7 +1124,8 @@ footer a{color:var(--dim)}
       <p class="note">Vessel, Eclipse and Dark Matter combine in-game character portraits with rendered Asphyxia-UI frame artwork.</p>
     </section>
 
-    <section id="schemes" aria-labelledby="schemes-title">
+    <section id="schemes" aria-labelledby="schemes-title" class="paper-leaf">
+      <div class="strip-chapter" aria-hidden="true">03<span> / </span>INK & COLOR</div>
       <div class="eyebrow">// Color schemes</div>
       <h2 class="title" id="schemes-title">Find your color scheme</h2>
       <p class="sub">Asphyxia (Nebula) is the default for fresh installs. Try the swatches here, or choose a theme in <code style="font-family:var(--f-mono);color:var(--cyan)">/asp</code> in game.</p>
@@ -958,12 +1143,13 @@ footer a{color:var(--dim)}
       <p class="note">The swatches use the in-game gradients. Website accents are adjusted for readability; previewing a scheme doesn’t change your in-game profile.</p>
     </section>
 
-    <section id="commands">
+    <section id="commands" class="paper-leaf">
+      <div class="strip-chapter" aria-hidden="true">04<span> / </span>SPEECH & SHORTCUTS</div>
       <div class="eyebrow">// Command line</div>
       <h2 class="title">Slash commands</h2>
       <p class="sub">Type these in chat to get where you need to go.</p>
       <div class="term">
-        <div class="term-head"><i></i><i></i>ASPHYXIA://CHAT</div>
+        <div class="term-head"><i></i><i></i>THE CHAT BOX</div>
         <div class="cmd"><code>/asp</code><span>Open the main configuration</span><button class="copy" data-c="/asp">COPY</button></div>
         <div class="cmd"><code>/aspinstall</code><span>Open the setup wizard</span><button class="copy" data-c="/aspinstall">COPY</button></div>
         <div class="cmd"><code>/asp route</code><span>See nearby quest stops in Odyssey</span><button class="copy" data-c="/asp route">COPY</button></div>
@@ -974,7 +1160,8 @@ footer a{color:var(--dim)}
       </div>
     </section>
 
-    <section id="install">
+    <section id="install" class="paper-leaf">
+      <div class="strip-chapter" aria-hidden="true">05<span> / </span>SETUP GUIDE</div>
       <div class="eyebrow">// Deployment</div>
       <h2 class="title">Install in five steps</h2>
       <p class="sub">Keep your <code style="font-family:var(--f-mono);color:var(--cyan)">WTF</code> folder when you upgrade and your profiles carry over.</p>
@@ -985,7 +1172,7 @@ footer a{color:var(--dim)}
         <li><b>Replace</b> the old folder in <code>Interface/AddOns</code> with the new <code>Asphyxia-UI</code> folder.</li>
         <li><b>Enable</b> Asphyxia-UI in the addon list and log in.</li>
       </ol>
-      <aside class="setup-help" id="setup-help" aria-labelledby="setup-help-title">
+      <aside class="setup-help paper-dialogue" id="setup-help" aria-labelledby="setup-help-title">
         <div>
           <h3 id="setup-help-title">Asphyxia Setup Help</h3>
           <p>Stuck on the install or trying to get a layout right? Join the Discord and ask in <b>#support</b>. Bring a screenshot and what <code>/asp build</code> shows.</p>
@@ -994,7 +1181,8 @@ footer a{color:var(--dim)}
       </aside>
     </section>
 
-    <section id="community">
+    <section id="community" class="paper-leaf">
+      <div class="strip-chapter" aria-hidden="true">06<span> / </span>COMMUNITY PAGES</div>
       <div class="eyebrow">// Community</div>
       <h2 class="title">Share your setup on Discord</h2>
       <p class="sub">Show us how you’ve set up your UI, ask a question, or share a change you made. Discord is where we talk through what’s working and what needs fixing.</p>
@@ -1028,7 +1216,8 @@ footer a{color:var(--dim)}
       <p class="dc-note dc-alt">Prefer GitHub? <a href="https://github.com/Rez666/asphyxia-ui-site/discussions">Report a bug or suggest a feature on GitHub Discussions</a>.</p>
     </section>
 
-    <div class="release-console" id="release-console">
+    <div class="release-console paper-leaf" id="release-console">
+      <div class="strip-chapter" aria-hidden="true">07<span> / </span>THE BACK COVER</div>
       <div class="console-meta">
         <span class="console-label"><i aria-hidden="true"></i> WoW Forever<span id="download-version"></span></span>
         <span class="console-channel">Current build</span>
@@ -1083,7 +1272,8 @@ footer a{color:var(--dim)}
       <div class="console-foot"><span>Free ZIP for WoW Forever</span><a href="#install">How to install</a></div>
     </div>
 
-    <footer>
+    <footer class="paper-leaf">
+      <span class="paper-end" aria-hidden="true">END OF ISSUE</span>
       <span>&copy; 2026 Asphyxia (Rez I.) · Asphyxia-UI · Free to share, not for sale · For WoW Forever only · alpha build, features may change</span>
       <span class="foot-links"><a id="cfg-foot-discord" hidden>Discord</a><a id="cfg-foot-youtube" hidden>YouTube</a><a id="cfg-foot-patreon" hidden>Patreon</a><a id="cfg-foot-paypal" hidden>PayPal</a><a id="cfg-foot-github" hidden>GitHub</a><a href="https://github.com/Rez666/asphyxia-ui-site/releases/tag/asphyxia-latest">Release notes</a></span>
     </footer>
@@ -1363,7 +1553,7 @@ footer a{color:var(--dim)}
   if(!('IntersectionObserver' in window)||!window.matchMedia)return;
   var preference=window.matchMedia('(prefers-reduced-motion: reduce)');
   if(preference.matches)return;
-  var selector='#built-in .sys, #built-in .title, #frames .style, #frames .title';
+  var selector='#built-in .sys, #built-in .title, #frames .style, #frames .title, .paper-leaf';
   var nodes=Array.from(document.querySelectorAll(selector));
   var icons=document.querySelectorAll('#class-icons .pack-icon');
   icons.forEach(function(icon,i){
