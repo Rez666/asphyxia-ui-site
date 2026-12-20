@@ -496,17 +496,16 @@ footer a{color:var(--dim)}
 .setup-help .btn{flex:none;align-self:center}
 .console-actions #support h2{margin:0 0 10px;text-align:center;color:#ffe2a1;font:700 clamp(18px,2.4vw,24px)/1.2 var(--f-display)}
 .console-actions #support h2{display:flex;align-items:center;justify-content:center;gap:8px}
-.console-actions #support .astro-spotlight{display:grid;grid-template-columns:minmax(82px,128px) minmax(0,1fr);gap:clamp(10px,2vw,20px);align-items:center;max-width:420px;margin:0 auto 16px;padding:10px;background:linear-gradient(145deg,#171026,#0b1021);border:2px solid #2a203b;border-left:4px solid #fa598d;box-shadow:4px 4px 0 #080510;text-align:left}
-.astro-panel{position:relative;aspect-ratio:382/540;min-width:0;overflow:hidden;border:1px solid #675279;background:#100c20}
-.astro-panel video{width:100%;height:100%;display:block;object-fit:contain}
-.astro-caption{min-width:0;line-height:1.45;color:#dfd0e9}
-.astro-caption .astro-kicker{display:block;color:#6ee7f1;font:700 .67rem/1.35 var(--f-display);letter-spacing:.13em;text-transform:uppercase}
-.astro-caption strong{display:block;color:#ffe3b6;font:700 clamp(17px,2.1vw,24px)/1.1 var(--f-display);margin:.3rem 0}
-.astro-caption .astro-sub{display:block;font-size:.82rem}
-.astro-toggle{font:600 .72rem/1.2 system-ui,sans-serif;margin-top:8px;min-height:32px;padding:4px 8px;border:1px solid #725184;background:#271634;color:#f8ebff;cursor:pointer}
+.console-actions #support .astro-spotlight{display:grid;grid-template-columns:minmax(0,1fr);width:min(100%,294px);box-sizing:border-box;margin:0 auto 16px;padding:8px;background:linear-gradient(145deg,#171026,#0b1021);border:2px solid #2a203b;border-left:4px solid #fa598d;box-shadow:4px 4px 0 #080510;text-align:left}
+.astro-panel{position:relative;width:100%;aspect-ratio:510/720;min-width:0;overflow:hidden;border:1px solid #675279;background:#100c20;box-sizing:border-box}
+.astro-panel video{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain;object-position:center}
+.astro-caption{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"label button" "name button" "sub button";column-gap:8px;align-items:center;padding:8px 4px 2px;min-width:0;line-height:1.4;color:#dfd0e9}
+.astro-caption .astro-kicker{grid-area:label;color:#6ee7f1;font:700 .65rem/1.35 var(--f-display);letter-spacing:.12em;text-transform:uppercase}
+.astro-caption strong{grid-area:name;color:#ffe3b6;font:700 clamp(17px,2.1vw,24px)/1.1 var(--f-display);margin:.2rem 0}
+.astro-caption .astro-sub{grid-area:sub;font-size:.8rem}
+.astro-toggle{grid-area:button;font:600 .72rem/1.2 system-ui,sans-serif;min-height:36px;padding:5px 7px;border:1px solid #725184;background:#271634;color:#f8ebff;cursor:pointer;max-width:85px}
 .astro-toggle[hidden]{display:none}
 .astro-toggle:hover,.astro-toggle:focus-visible{border-color:#89f4fa;outline:2px solid #89f4fa;outline-offset:2px}
-@media(max-width:395px){.console-actions #support .astro-spotlight{grid-template-columns:minmax(72px,100px) minmax(0,1fr);padding:7px;gap:9px}}
 .console-actions #download h2{display:flex;align-items:center;justify-content:center;gap:clamp(4px,1.3vw,14px)}
 .console-actions #download h2 span{min-width:0}
 .space-helm{width:clamp(27px,5.2vw,53px);height:auto;flex:none;filter:drop-shadow(0 0 4px #79cfd969)}
@@ -1251,8 +1250,8 @@ footer.paper-leaf a{color:#4e2853}
 </svg></h2>
           <figure class="astro-spotlight">
             <div class="astro-panel">
-              <video id="astro-zero-g" width="382" height="540" muted loop playsinline preload="none" poster="img/astro-skull-zero-g.webp" data-src="img/astro-skull-zero-g.webm" data-fallback="img/astro-skull-zero-g.mp4" role="img" aria-label="Astro Skull floats in violet armor with a flaming chrome skull and cyan thrusters.">
-                <img src="img/astro-skull-zero-g.webp" loading="lazy" alt="Astro Skull, a flaming chrome skull in violet space armor." width="382" height="540">
+              <video id="astro-zero-g" width="510" height="720" muted loop playsinline preload="none" poster="img/astro-skull-zero-g-large.webp" data-src="img/astro-skull-zero-g-large.webm" data-fallback="img/astro-skull-zero-g-large.mp4" role="img" aria-label="Astro Skull floats in violet armor with a flaming chrome skull and cyan thrusters.">
+                <img src="img/astro-skull-zero-g-large.webp" loading="lazy" alt="Astro Skull, a flaming chrome skull in violet space armor." width="510" height="720">
               </video>
             </div>
             <figcaption class="astro-caption">
