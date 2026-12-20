@@ -1251,7 +1251,7 @@ footer.paper-leaf a{color:#4e2853}
 </svg></h2>
           <figure class="astro-spotlight">
             <div class="astro-panel">
-              <video id="astro-zero-g" width="382" height="540" muted loop playsinline preload="none" poster="img/astro-skull-zero-g.webp" data-src="img/astro-skull-zero-g.mp4" role="img" aria-label="Astro Skull floats in violet armor with a flaming chrome skull and cyan thrusters.">
+              <video id="astro-zero-g" width="382" height="540" muted loop playsinline preload="none" poster="img/astro-skull-zero-g.webp" data-src="img/astro-skull-zero-g.webm" data-fallback="img/astro-skull-zero-g.mp4" role="img" aria-label="Astro Skull floats in violet armor with a flaming chrome skull and cyan thrusters.">
                 <img src="img/astro-skull-zero-g.webp" loading="lazy" alt="Astro Skull, a flaming chrome skull in violet space armor." width="382" height="540">
               </video>
             </div>
@@ -1612,7 +1612,7 @@ footer.paper-leaf a{color:#4e2853}
       if (!wantsMotion) toggle.textContent = 'Play animation';
       return;
     }
-    if (!video.getAttribute('src')) video.src = video.dataset.src;
+    if (!video.getAttribute('src')) video.src = video.canPlayType('video/webm; codecs=vp9') ? video.dataset.src : video.dataset.fallback;
     video.play().then(() => {
       toggle.textContent = video.paused ? 'Play animation' : 'Pause animation';
     }).catch(() => { toggle.textContent = 'Play animation'; });
