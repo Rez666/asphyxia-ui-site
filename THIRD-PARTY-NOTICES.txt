@@ -107,3 +107,11 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+AFK Screen optional soundtrack
+------------------------------
+Goliath by Scott Buckley - released under CC BY 4.0.
+Source: https://www.scottbuckley.com.au/library/goliath/
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: transcoded to Ogg Vorbis and attenuated 5 dB for background use.
+The full arrangement is otherwise unchanged.
