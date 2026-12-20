@@ -115,3 +115,9 @@ Source: https://www.scottbuckley.com.au/library/goliath/
 License: https://creativecommons.org/licenses/by/4.0/
 Changes: transcoded to Ogg Vorbis and attenuated 5 dB for background use.
 The full arrangement is otherwise unchanged.
+
+Odyssey quest recordings (CC BY 4.0)
+The bundled locations are adapted from Efficient Games EG Link for WoW Forever
+and the Polestar project’s player recordings. See
+Modules/QuestData/Odyssey-Recordings-CREDITS.txt for full attribution,
+source revisions, and changes.
