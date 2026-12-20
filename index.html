@@ -496,6 +496,17 @@ footer a{color:var(--dim)}
 .setup-help .btn{flex:none;align-self:center}
 .console-actions #support h2{margin:0 0 10px;text-align:center;color:#ffe2a1;font:700 clamp(18px,2.4vw,24px)/1.2 var(--f-display)}
 .console-actions #support h2{display:flex;align-items:center;justify-content:center;gap:8px}
+.console-actions #support .astro-spotlight{display:grid;grid-template-columns:minmax(82px,128px) minmax(0,1fr);gap:clamp(10px,2vw,20px);align-items:center;max-width:420px;margin:0 auto 16px;padding:10px;background:linear-gradient(145deg,#171026,#0b1021);border:2px solid #2a203b;border-left:4px solid #fa598d;box-shadow:4px 4px 0 #080510;text-align:left}
+.astro-panel{position:relative;aspect-ratio:382/540;min-width:0;overflow:hidden;border:1px solid #675279;background:#100c20}
+.astro-panel video{width:100%;height:100%;display:block;object-fit:contain}
+.astro-caption{min-width:0;line-height:1.45;color:#dfd0e9}
+.astro-caption .astro-kicker{display:block;color:#6ee7f1;font:700 .67rem/1.35 var(--f-display);letter-spacing:.13em;text-transform:uppercase}
+.astro-caption strong{display:block;color:#ffe3b6;font:700 clamp(17px,2.1vw,24px)/1.1 var(--f-display);margin:.3rem 0}
+.astro-caption .astro-sub{display:block;font-size:.82rem}
+.astro-toggle{font:600 .72rem/1.2 system-ui,sans-serif;margin-top:8px;min-height:32px;padding:4px 8px;border:1px solid #725184;background:#271634;color:#f8ebff;cursor:pointer}
+.astro-toggle[hidden]{display:none}
+.astro-toggle:hover,.astro-toggle:focus-visible{border-color:#89f4fa;outline:2px solid #89f4fa;outline-offset:2px}
+@media(max-width:395px){.console-actions #support .astro-spotlight{grid-template-columns:minmax(72px,100px) minmax(0,1fr);padding:7px;gap:9px}}
 .console-actions #download h2{display:flex;align-items:center;justify-content:center;gap:clamp(4px,1.3vw,14px)}
 .console-actions #download h2 span{min-width:0}
 .space-helm{width:clamp(27px,5.2vw,53px);height:auto;flex:none;filter:drop-shadow(0 0 4px #79cfd969)}
@@ -1238,6 +1249,19 @@ footer.paper-leaf a{color:#4e2853}
   <path fill="#f2dbac" stroke="#1b1520" stroke-width="1.25" d="M20 13C11 13 6.6 18.2 6.6 25c0 5.2 2.7 8.2 6.1 9.7l.9 3.7h12.9l.9-3.7c3.5-1.5 6.1-4.5 6.1-9.7 0-6.8-4.4-12-13.5-12z"/>
   <g fill="#261829"><path d="M10.7 24.5c.1-2 2.8-2.8 4.9-1.5 1.7 1.1 2 3.2.7 4.4-1.8 1.6-5.9.6-5.6-2.9zM29.3 24.5c-.1-2-2.8-2.8-4.9-1.5-1.7 1.1-2 3.2-.7 4.4 1.8 1.6 5.9.6 5.6-2.9zM17.8 30.8l2.2-3.5 2.2 3.5z"/><path d="M16 34.5h1v3.4h-1zm3.5 0h1v3.4h-1zm3.5 0h1v3.4h-1z"/></g>
 </svg></h2>
+          <figure class="astro-spotlight">
+            <div class="astro-panel">
+              <video id="astro-zero-g" width="382" height="540" muted loop playsinline preload="none" poster="img/astro-skull-zero-g.webp" data-src="img/astro-skull-zero-g.mp4" role="img" aria-label="Astro Skull floats in violet armor with a flaming chrome skull and cyan thrusters.">
+                <img src="img/astro-skull-zero-g.webp" loading="lazy" alt="Astro Skull, a flaming chrome skull in violet space armor." width="382" height="540">
+              </video>
+            </div>
+            <figcaption class="astro-caption">
+              <span class="astro-kicker">The Asphyxia mascot</span>
+              <strong>Astro Skull</strong>
+              <span class="astro-sub">Zero-G suit. Still on fire.</span>
+              <button type="button" class="astro-toggle" aria-controls="astro-zero-g" hidden>Play animation</button>
+            </figcaption>
+          </figure>
           <div class="console-support" id="cfg-paypal-card" hidden>
             <a class="pay-button console-button" id="cfg-paypal" aria-label="Support the project on PayPal" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.016 19.198h-4.2a.562.562 0 0 1-.555-.65L5.093.584A.692.692 0 0 1 5.776 0h7.222c3.417 0 5.904 2.488 5.846 5.5-.006.25-.027.5-.066.747A6.794 6.794 0 0 1 12.071 12H8.743a.69.69 0 0 0-.682.583l-.325 2.056-.013.083-.692 4.39-.015.087zM19.79 6.142c-.01.087-.01.175-.023.261a7.76 7.76 0 0 1-7.695 6.598H9.007l-.283 1.795-.013.083-.692 4.39-.134.843-.014.088H6.86l-.497 3.15a.562.562 0 0 0 .555.65h3.612c.34 0 .63-.249.683-.585l.952-6.031a.692.692 0 0 1 .683-.584h2.126a6.793 6.793 0 0 0 6.707-5.752c.306-1.95-.466-3.744-1.89-4.906z"/></svg><span class="pay-button-copy"><span>Support the project</span><strong>PayPal</strong></span><svg class="exit-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </div>
@@ -1572,6 +1596,42 @@ footer.paper-leaf a{color:#4e2853}
     view.disconnect();
     nodes.forEach(function(node){node.classList.remove('comic-seen');});
   });
+})();
+</script>
+<script>
+(() => {
+  const video = document.getElementById('astro-zero-g');
+  const toggle = document.querySelector('.astro-toggle');
+  if (!video || !toggle) return;
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let visible = false, choice = null;
+  const refresh = () => {
+    const wantsMotion = choice === null ? !motion.matches : choice;
+    if (!wantsMotion || !visible || document.hidden) {
+      video.pause();
+      if (!wantsMotion) toggle.textContent = 'Play animation';
+      return;
+    }
+    if (!video.getAttribute('src')) video.src = video.dataset.src;
+    video.play().then(() => {
+      toggle.textContent = video.paused ? 'Play animation' : 'Pause animation';
+    }).catch(() => { toggle.textContent = 'Play animation'; });
+  };
+  toggle.hidden = false;
+  toggle.addEventListener('click', () => { choice = video.paused; refresh(); });
+  const onPreference = () => { choice = null; refresh(); };
+  if (motion.addEventListener) motion.addEventListener('change', onPreference);
+  else if (motion.addListener) motion.addListener(onPreference);
+  document.addEventListener('visibilitychange', refresh);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting && entry.intersectionRatio >= 0.15;
+      refresh();
+    }, {threshold: [0, 0.15]}).observe(video);
+  } else {
+    visible = true;
+    toggle.addEventListener('focus', refresh, {once: true});
+  }
 })();
 </script>
 </body>
