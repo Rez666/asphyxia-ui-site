@@ -457,8 +457,8 @@ footer a{color:var(--dim)}
 .console-label i{display:inline-block;margin-right:5px;width:6px;height:6px;transform:translateY(-2px) rotate(45deg);background:var(--cyan);box-shadow:0 0 9px var(--cyan)}
 .console-label #download-version{color:#9beaf5;margin-left:.5em}.console-channel{color:#b5b8c8}
 .console-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin:17px 0 14px}
-.console-actions #support{width:min(100%,370px);justify-self:center}
-.console-actions #download{width:min(100%,640px);justify-self:center;text-align:center;border-top:1px solid #3d4254;padding-top:13px}
+.console-actions #support{width:100%;justify-self:stretch}
+.console-actions #download{width:100%;justify-self:stretch;text-align:center;border-top:1px solid #3d4254;padding-top:13px}
 .console-actions #download h2{margin:0 0 13px;color:var(--ink);font:700 clamp(28px,5.3vw,50px)/1.1 var(--f-display);text-wrap:balance;letter-spacing:-.025em}
 .release-console.motion-ready #release-download-title{animation:release-headline-in .64s cubic-bezier(.2,.7,.2,1) .92s 1 both}
 @keyframes release-headline-in{from{opacity:.56;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
@@ -481,7 +481,9 @@ footer a{color:var(--dim)}
 .pay-button .exit-arrow{width:.8em;height:.8em}
 .release-console .download-button{max-width:none;margin:0;color:#0b0d24;border:1px solid #d8f8ff;
   background:linear-gradient(105deg,#e885eb,#c9c2f7 45%,#64e5f4);box-shadow:0 0 18px #5cbae32b,inset 0 1px #fff9}
-.release-console.motion-ready .pay-button::after{animation:console-sheen 1.1s ease-out .2s 1 both}
+.release-console .pay-button::after{background:linear-gradient(108deg,transparent 22%,#ffe4a52e 42%,#fff2c49e 50%,#ffe4a52e 58%,transparent 78%);background-size:225% 100%}
+.release-console .pay-button.paypal-shining::after{animation:paypal-glow 5.6s ease-out .2s infinite}
+@keyframes paypal-glow{0%{opacity:0;background-position:155% 0}8%{opacity:.63}19%{opacity:.55}27%,100%{opacity:0;background-position:-68% 0}}
 .release-console.motion-ready .download-button::after{animation:console-sheen 1.15s ease-out 1.54s 1 both}
 @keyframes console-sheen{0%{opacity:0;background-position:160% 0}20%{opacity:.75}75%{opacity:.6}100%{opacity:0;background-position:-63% 0}}
 .console-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px 10px;color:#c2c5d6;font-size:13px}
@@ -496,16 +498,21 @@ footer a{color:var(--dim)}
 .setup-help .btn{flex:none;align-self:center}
 .console-actions #support h2{margin:0 0 10px;text-align:center;color:#ffe2a1;font:700 clamp(18px,2.4vw,24px)/1.2 var(--f-display)}
 .console-actions #support h2{display:flex;align-items:center;justify-content:center;gap:8px}
-.console-actions #support .astro-spotlight{display:grid;grid-template-columns:minmax(0,1fr);width:min(100%,294px);box-sizing:border-box;margin:0 auto 16px;padding:8px;background:linear-gradient(145deg,#171026,#0b1021);border:2px solid #2a203b;border-left:4px solid #fa598d;box-shadow:4px 4px 0 #080510;text-align:left}
-.astro-panel{position:relative;width:100%;aspect-ratio:510/720;min-width:0;overflow:hidden;border:1px solid #675279;background:#100c20;box-sizing:border-box}
+.console-actions #support .astro-spotlight{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;gap:clamp(16px,4.1vw,52px);width:100%;box-sizing:border-box;margin:0;padding:clamp(10px,1.7vw,22px);background:linear-gradient(145deg,#171026,#0b1021);border:2px solid #2a203b;border-left:4px solid #fa598d;box-shadow:4px 4px 0 #080510;text-align:left}
+.astro-panel{position:relative;width:100%;aspect-ratio:765/1080;min-width:0;overflow:hidden;border:1px solid #675279;background:#100c20;box-sizing:border-box}
 .astro-panel video{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain;object-position:center}
-.astro-caption{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"label button" "name button" "sub button";column-gap:8px;align-items:center;padding:8px 4px 2px;min-width:0;line-height:1.4;color:#dfd0e9}
-.astro-caption .astro-kicker{grid-area:label;color:#6ee7f1;font:700 .65rem/1.35 var(--f-display);letter-spacing:.12em;text-transform:uppercase}
-.astro-caption strong{grid-area:name;color:#ffe3b6;font:700 clamp(17px,2.1vw,24px)/1.1 var(--f-display);margin:.2rem 0}
-.astro-caption .astro-sub{grid-area:sub;font-size:.8rem}
-.astro-toggle{grid-area:button;font:600 .72rem/1.2 system-ui,sans-serif;min-height:36px;padding:5px 7px;border:1px solid #725184;background:#271634;color:#f8ebff;cursor:pointer;max-width:85px}
-.astro-toggle[hidden]{display:none}
-.astro-toggle:hover,.astro-toggle:focus-visible{border-color:#89f4fa;outline:2px solid #89f4fa;outline-offset:2px}
+.astro-caption{display:flex;flex-direction:column;min-width:0;padding:0 clamp(4px,2vw,20px) 0 0;color:#dfd0e9;line-height:1.45}
+.astro-caption .astro-kicker{color:#6ee7f1;font:700 clamp(.69rem,1.25vw,.87rem)/1.35 var(--f-display);letter-spacing:.13em;text-transform:uppercase}
+.astro-caption strong.astro-name{color:#ffe3b6;font:700 clamp(32px,6vw,67px)/.95 var(--f-display);margin:.4rem 0 .6rem;letter-spacing:-.04em;text-wrap:balance}
+.astro-caption .astro-sub{font-size:clamp(.85rem,1.4vw,1.05rem);color:#e9d6ed}
+.astro-caption .console-support{width:100%;margin:clamp(14px,2.7vw,28px) 0 0}
+.astro-caption .console-support .pay-button{width:100%;box-sizing:border-box}
+@media(max-width:660px){
+ .console-actions #support .astro-spotlight{grid-template-columns:minmax(0,1fr);gap:15px}
+ .astro-panel{width:min(100%,442px);justify-self:center}
+ .astro-caption{padding:0;text-align:center;align-items:center}
+ .astro-caption .console-support{max-width:420px;margin:14px auto 0}
+}
 .console-actions #download h2{display:flex;align-items:center;justify-content:center;gap:clamp(4px,1.3vw,14px)}
 .console-actions #download h2 span{min-width:0}
 .space-helm{width:clamp(27px,5.2vw,53px);height:auto;flex:none;filter:drop-shadow(0 0 4px #79cfd969)}
@@ -865,7 +872,7 @@ main>.hero.paper-leaf{width:calc(100% - 40px);max-width:1180px;margin-top:22px}
 #release-console.paper-leaf{--sheet:#e7c49c;max-width:100%;margin:24px auto}
 #release-console .console-meta{background:#2c2637;color:#fff0d2;padding:9px 12px;border:2px solid #221c2d}
 #release-console .console-label,#release-console .console-channel{color:#fae4c3}
-#release-console .console-actions{grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);gap:12px}
+#release-console .console-actions{grid-template-columns:minmax(0,1fr);gap:12px}
 #release-console .console-actions section{
  background:#221c2c;border:2px solid #281c2d;padding:15px 12px;
  box-shadow:4px 5px 0 #794f59;width:100%;max-width:unset;align-self:stretch
@@ -1250,20 +1257,19 @@ footer.paper-leaf a{color:#4e2853}
 </svg></h2>
           <figure class="astro-spotlight">
             <div class="astro-panel">
-              <video id="astro-zero-g" width="510" height="720" muted loop playsinline preload="none" poster="img/astro-skull-zero-g-large.webp" data-src="img/astro-skull-zero-g-large.webm" data-fallback="img/astro-skull-zero-g-large.mp4" role="img" aria-label="Astro Skull floats in violet armor with a flaming chrome skull and cyan thrusters.">
-                <img src="img/astro-skull-zero-g-large.webp" loading="lazy" alt="Astro Skull, a flaming chrome skull in violet space armor." width="510" height="720">
+              <video id="astro-zero-g" width="765" height="1080" muted loop playsinline preload="none" poster="img/astro-skull-zero-g-feature.webp" data-src="img/astro-skull-zero-g-feature.webm" data-fallback="img/astro-skull-zero-g-feature.mp4" role="img" aria-label="Astro Skull floats in violet armor with a flaming chrome skull and cyan thrusters.">
+                <img src="img/astro-skull-zero-g-feature.webp" loading="lazy" alt="Astro Skull, a flaming chrome skull in violet space armor." width="765" height="1080">
               </video>
             </div>
             <figcaption class="astro-caption">
               <span class="astro-kicker">The Asphyxia mascot</span>
-              <strong>Astro Skull</strong>
+              <strong class="astro-name">Astro Skull</strong>
               <span class="astro-sub">Zero-G suit. Still on fire.</span>
-              <button type="button" class="astro-toggle" aria-controls="astro-zero-g" hidden>Play animation</button>
+              <div class="console-support" id="cfg-paypal-card" hidden>
+                <a class="pay-button console-button" id="cfg-paypal" aria-label="Support the project on PayPal" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.016 19.198h-4.2a.562.562 0 0 1-.555-.65L5.093.584A.692.692 0 0 1 5.776 0h7.222c3.417 0 5.904 2.488 5.846 5.5-.006.25-.027.5-.066.747A6.794 6.794 0 0 1 12.071 12H8.743a.69.69 0 0 0-.682.583l-.325 2.056-.013.083-.692 4.39-.015.087zM19.79 6.142c-.01.087-.01.175-.023.261a7.76 7.76 0 0 1-7.695 6.598H9.007l-.283 1.795-.013.083-.692 4.39-.134.843-.014.088H6.86l-.497 3.15a.562.562 0 0 0 .555.65h3.612c.34 0 .63-.249.683-.585l.952-6.031a.692.692 0 0 1 .683-.584h2.126a6.793 6.793 0 0 0 6.707-5.752c.306-1.95-.466-3.744-1.89-4.906z"/></svg><span class="pay-button-copy"><span>Support the project</span><strong>PayPal</strong></span><svg class="exit-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              </div>
             </figcaption>
           </figure>
-          <div class="console-support" id="cfg-paypal-card" hidden>
-            <a class="pay-button console-button" id="cfg-paypal" aria-label="Support the project on PayPal" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.016 19.198h-4.2a.562.562 0 0 1-.555-.65L5.093.584A.692.692 0 0 1 5.776 0h7.222c3.417 0 5.904 2.488 5.846 5.5-.006.25-.027.5-.066.747A6.794 6.794 0 0 1 12.071 12H8.743a.69.69 0 0 0-.682.583l-.325 2.056-.013.083-.692 4.39-.015.087zM19.79 6.142c-.01.087-.01.175-.023.261a7.76 7.76 0 0 1-7.695 6.598H9.007l-.283 1.795-.013.083-.692 4.39-.134.843-.014.088H6.86l-.497 3.15a.562.562 0 0 0 .555.65h3.612c.34 0 .63-.249.683-.585l.952-6.031a.692.692 0 0 1 .683-.584h2.126a6.793 6.793 0 0 0 6.707-5.752c.306-1.95-.466-3.744-1.89-4.906z"/></svg><span class="pay-button-copy"><span>Support the project</span><strong>PayPal</strong></span><svg class="exit-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
         </section>
         <section id="download" aria-labelledby="release-download-title">
           <h2 id="release-download-title"><svg viewBox="0 0 48 44" class="space-helm" aria-hidden="true" focusable="false">
@@ -1600,36 +1606,37 @@ footer.paper-leaf a{color:#4e2853}
 <script>
 (() => {
   const video = document.getElementById('astro-zero-g');
-  const toggle = document.querySelector('.astro-toggle');
-  if (!video || !toggle) return;
+  const paypal = document.getElementById('cfg-paypal');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  let visible = false, choice = null;
+  let videoVisible = false, paypalVisible = false;
   const refresh = () => {
-    const wantsMotion = choice === null ? !motion.matches : choice;
-    if (!wantsMotion || !visible || document.hidden) {
+    const permitted = !motion.matches && !document.hidden;
+    if (paypal) paypal.classList.toggle('paypal-shining', permitted && paypalVisible);
+    if (!video) return;
+    if (!permitted || !videoVisible) {
       video.pause();
-      if (!wantsMotion) toggle.textContent = 'Play animation';
       return;
     }
     if (!video.getAttribute('src')) video.src = video.canPlayType('video/webm; codecs=vp9') ? video.dataset.src : video.dataset.fallback;
-    video.play().then(() => {
-      toggle.textContent = video.paused ? 'Play animation' : 'Pause animation';
-    }).catch(() => { toggle.textContent = 'Play animation'; });
+    if (video.paused) video.play().catch(() => {});
   };
-  toggle.hidden = false;
-  toggle.addEventListener('click', () => { choice = video.paused; refresh(); });
-  const onPreference = () => { choice = null; refresh(); };
-  if (motion.addEventListener) motion.addEventListener('change', onPreference);
-  else if (motion.addListener) motion.addListener(onPreference);
+  if (motion.addEventListener) motion.addEventListener('change', refresh);
+  else if (motion.addListener) motion.addListener(refresh);
   document.addEventListener('visibilitychange', refresh);
   if ('IntersectionObserver' in window) {
-    new IntersectionObserver(([entry]) => {
-      visible = entry.isIntersecting && entry.intersectionRatio >= 0.15;
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        const visible = entry.isIntersecting && entry.intersectionRatio >= 0.15;
+        if (entry.target === video) videoVisible = visible;
+        if (entry.target === paypal) paypalVisible = visible;
+      }
       refresh();
-    }, {threshold: [0, 0.15]}).observe(video);
+    }, { threshold: [0, 0.15] });
+    if (video) observer.observe(video);
+    if (paypal) observer.observe(paypal);
   } else {
-    visible = true;
-    toggle.addEventListener('focus', refresh, {once: true});
+    videoVisible = paypalVisible = true;
+    refresh();
   }
 })();
 </script>
