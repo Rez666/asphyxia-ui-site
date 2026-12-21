@@ -113,7 +113,7 @@ AFK Screen optional soundtrack
 Goliath by Scott Buckley - released under CC BY 4.0.
 Source: https://www.scottbuckley.com.au/library/goliath/
 License: https://creativecommons.org/licenses/by/4.0/
-Changes: transcoded to Ogg Vorbis and attenuated 5 dB for background use.
+Changes: attenuated 5 dB for background use; packaged in Ogg Vorbis and as a compatible MP3 re-encode.
 The full arrangement is otherwise unchanged.
 
 Odyssey quest recordings (CC BY 4.0)
