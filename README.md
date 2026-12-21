@@ -1,6 +1,6 @@
 # Asphyxia-UI
 
-A dark, neon-lit custom interface for **WoW Forever**: unit frames (Morph, Norm, Eclipse, Dark Matter), action bars, inventory, damage meter, Raid Control and skinned Blizzard windows.
+A dark, neon-lit custom interface for **WoW Forever**: unit frames (Morph, Norm, Eclipse, Dark Matter), action bars, inventory, Aftershock (damage and healing meter), Raid Control and skinned Blizzard windows.
 
 - **Website:** https://asphyxia-ui.com
 - **Download:** [Latest Asphyxia-UI installer](https://asphyxia-ui.com/#download)
