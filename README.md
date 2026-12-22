@@ -25,11 +25,8 @@ Third-party libraries, fonts and media keep their own licenses, listed in [THIRD
 
 **Asphyxia**: Author, Creator, Design & Development
 
-### Special Thanks
-
-**Vulgar**: For playtesting Asphyxia-UI, suggesting features, providing feedback on improvements, and helping squash bugs.
-
 ### People and inspiration
+- **Vulgar**: For playtesting Asphyxia-UI, suggesting features, providing feedback on improvements, and helping squash bugs.
 - **Tukz**: TukUI introduced Asphyxia to addon development.
 - **Elv22**: ElvUI introduced Asphyxia to addon development.
 - **Simpy**: UI design inspiration.
