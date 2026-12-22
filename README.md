@@ -23,18 +23,24 @@ Third-party libraries, fonts and media keep their own licenses, listed in [THIRD
 
 ## Credits and thanks
 
+**Author, Creator, Design & Development:** Asphyxia
+
 ### Special Thanks
 
 **Vulgar**: For playtesting Asphyxia-UI, suggesting features, providing feedback on improvements, and helping squash bugs.
 
 ### People and inspiration
-Special thanks to **Tukz, Hydra, Elv22, Safturento, Ekst, Munglunch, Simpy and the ElvUI team**.
-
-- **Simpy, Elv22 and Tukz**: for the inspiration and encouragement throughout this addon-development journey.
-- **Hydra**: for the introduction to Lua through the original AsphyxiaUI project.
-- **Safturento**: for advice and help with the original AsphyxiaUI.
-- **Jiberish and Eltruism**: for the inspiration their UI work has provided.
-- **Munglunch**: for the inspiration behind SupervillainUI and its distinctive approach to interface design.
+- **Tukz**: TukUI introduced Asphyxia to addon development.
+- **Elv22**: ElvUI introduced Asphyxia to addon development.
+- **Simpy**: UI design inspiration.
+- **Hydra**: Introduced Asphyxia to Lua.
+- **Safturento**: Helped develop layout ideas.
+- **Smelly**: Suggested the mana bar offset.
+- **Jiberish**: UI design inspiration.
+- **Eltruism**: UI design inspiration.
+- **Munglunch**: UI design inspiration from SupervillainUI.
+- **Eclípsé**: Designed the [original AsphyxiaUI action-bar toggle system](https://github.com/Asphyxia/Tukui/blob/3c8e581abc23fc8bcd7aa8668affe30e6204be5d/Tukui/modules/actionbars/Toggle.lua#L1-L5), which inspired the current presets’ hover tabs.
+- **Ekst and the ElvUI team**: Acknowledged for their work on WoW UI addons.
 - **Library and media authors**: the authors of the included shared libraries, fonts, textures and other credited assets, whose individual notices and terms remain applicable.
 
 Inspiration acknowledgments recognize creative influence; they do not imply endorsement or collaboration.
