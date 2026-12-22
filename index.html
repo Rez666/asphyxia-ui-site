@@ -956,11 +956,21 @@ footer.paper-leaf a{color:#4e2853}
 #community .dc-card:nth-child(3){background:radial-gradient(#65413945 .9px,transparent 1.2px) 0 0/5px 5px,#addae7}
 #community .dc-card p{background:#fff3da;border:1px solid #662c43;padding:6px;border-radius:8px}
 #community .dc-card .dc-note{background:none;border:0;padding:0}
-/* Dedicated community acknowledgment, independent of donation and download. */
-#community .community-thanks{margin:16px 0 0;padding:12px 16px;border:3px solid #1f1623;background:#fff0c8;color:#261c2c;box-shadow:3px 3px 0 #75495c}
-#community .community-thanks .thanks-kicker{display:inline-block;padding:2px 7px;background:#312638;color:#ffebbd;font:700 11px/1.55 var(--f-mono);text-transform:uppercase;letter-spacing:.09em}
-#community .community-thanks h3{margin:5px 0 3px;font:850 italic 25px/1.12 system-ui,sans-serif;color:#2b2034}
-#community .community-thanks p{margin:0;font:550 15px/1.45 system-ui,sans-serif;color:#382e44}
+/* Credits share the comic-paper treatment without competing with Support. */
+#credits.paper-leaf{--sheet:#f1d8ba;color:#2b2034;margin:24px auto}
+#credits .credits-title{margin:0 0 6px;font:900 italic clamp(26px,5vw,37px)/1 system-ui,sans-serif;color:#2b2034}
+#credits .credits-byline,#credits .credits-note{margin:6px 0 12px;color:#382e44;font:550 14px/1.45 system-ui,sans-serif}
+#credits .credits-layout{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#credits .credits-layout>div{min-width:0}
+#credits .credits-layout h3{margin:0;padding:6px 10px;background:#30243b;color:#ffedce;font:750 17px/1.25 system-ui,sans-serif}
+#credits .credit-list{margin:0 0 12px;padding:0;list-style:none;border:2px solid #30243b;background:#fff1d5}
+#credits .credit-list li{display:block;padding:7px 10px;color:#382e44;font:550 14px/1.4 system-ui,sans-serif}
+#credits .credit-list li+li{border-top:1px solid #d4b69f}
+#credits .credit-list strong{display:block;color:#2b2034}
+#credits .credit-list a{color:#6b2855;text-decoration:underline}
+#credits #vulgar-thanks{scroll-margin-top:95px}
+@media(max-width:700px){#credits .credits-layout{grid-template-columns:minmax(0,1fr);gap:0}}
+
 #release-console .console-actions{border:4px solid #251c26;padding:8px;background:#fae7b9}
 #release-console .console-actions #support{background:radial-gradient(#c878484a .8px,transparent 1.2px) 0 0/5px 5px,#3a2534;border:3px solid #261b29;box-shadow:none}
 #release-console .console-actions #download{background:radial-gradient(#7591bd42 .8px,transparent 1.2px) 0 0/5px 5px,#262437;border:3px solid #201a2d;box-shadow:none}
@@ -1235,11 +1245,39 @@ footer.paper-leaf a{color:#4e2853}
         </article>
       </div>
       <p class="dc-note dc-alt">Prefer GitHub? <a href="https://github.com/Rez666/asphyxia-ui-site/discussions">Report a bug or suggest a feature on GitHub Discussions</a>.</p>
-      <aside class="community-thanks" aria-labelledby="vulgar-thanks">
-        <span class="thanks-kicker">Special Thanks</span>
-        <h3 id="vulgar-thanks">Vulgar</h3>
-        <p>For playtesting Asphyxia-UI, suggesting features, providing feedback on improvements, and helping squash bugs.</p>
-      </aside>
+    </section>
+
+    <section id="credits" class="paper-leaf" aria-labelledby="credits-title">
+      <h2 class="credits-title" id="credits-title">Credits</h2>
+      <p class="credits-byline"><strong>Design &amp; development:</strong> Asphyxia (Rez I.)</p>
+      <div class="credits-layout">
+        <div>
+          <h3>People &amp; inspiration</h3>
+          <ul class="credit-list">
+          <li><strong>Tukz</strong><span>Inspiration and encouragement.</span></li>
+          <li><strong>Elv22</strong><span>Inspiration and encouragement.</span></li>
+          <li><strong>Simpy</strong><span>Inspiration and encouragement.</span></li>
+          <li><strong>Hydra</strong><span>Got me started with Lua through the original AsphyxiaUI.</span></li>
+          <li><strong>Safturento</strong><span>Helped me along the way.</span></li>
+          <li><strong>Jiberish</strong><span>Thanks for the inspiration.</span></li>
+          <li><strong>Eltruism</strong><span>Thanks for the inspiration.</span></li>
+          <li><strong>Munglunch</strong><span>SupervillainUI showed me how much personality a WoW interface could have.</span></li>
+          <li><strong>Eclípsé</strong><span>Designed the <a href="https://github.com/Asphyxia/Tukui/blob/3c8e581abc23fc8bcd7aa8668affe30e6204be5d/Tukui/modules/actionbars/Toggle.lua#L1-L5">original AsphyxiaUI action-bar toggle system</a>, which inspired the current presets’ hover tabs.</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Special Thanks</h3>
+          <ul class="credit-list">
+            <li><strong id="vulgar-thanks">Vulgar</strong><span>For playtesting Asphyxia-UI, suggesting features, providing feedback on improvements, and helping squash bugs.</span></li>
+          </ul>
+          <h3>Libraries, data, fonts &amp; artwork</h3>
+          <ul class="credit-list">
+            <li><strong>Component authors</strong><span>See the <a href="https://github.com/Rez666/asphyxia-ui-site/blob/main/THIRD-PARTY-NOTICES.txt">third-party notices</a> for included libraries, fonts, textures, icons, and their licenses.</span></li>
+            <li><strong>Odyssey data</strong><span>Thanks to the players and projects who contributed observations. The download includes the QuestData credits and source notices.</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="credits-note">Inspiration credits do not imply endorsement or collaboration.</p>
     </section>
 
     <div class="release-console paper-leaf" id="release-console">
@@ -1313,7 +1351,7 @@ footer.paper-leaf a{color:#4e2853}
     <footer class="paper-leaf">
       <span class="paper-end" aria-hidden="true">END OF ISSUE</span>
       <span>&copy; 2026 Asphyxia (Rez I.) · Asphyxia-UI · Free to share, not for sale · For WoW Forever only · alpha build, features may change</span>
-      <span class="foot-links"><a id="cfg-foot-discord" hidden>Discord</a><a id="cfg-foot-youtube" hidden>YouTube</a><a id="cfg-foot-patreon" hidden>Patreon</a><a id="cfg-foot-paypal" hidden>PayPal</a><a id="cfg-foot-github" hidden>GitHub</a><a href="https://github.com/Rez666/asphyxia-ui-site/releases/tag/asphyxia-latest">Release notes</a></span>
+      <span class="foot-links"><a href="#credits">Credits</a><a id="cfg-foot-discord" hidden>Discord</a><a id="cfg-foot-youtube" hidden>YouTube</a><a id="cfg-foot-patreon" hidden>Patreon</a><a id="cfg-foot-paypal" hidden>PayPal</a><a id="cfg-foot-github" hidden>GitHub</a><a href="https://github.com/Rez666/asphyxia-ui-site/releases/tag/asphyxia-latest">Release notes</a></span>
     </footer>
   </div>
 </main>
