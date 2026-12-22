@@ -29,7 +29,7 @@ Third-party libraries, fonts and media keep their own licenses, listed in [THIRD
 - **Tukz**: TukUI introduced Asphyxia to addon development.
 - **Elv22**: ElvUI introduced Asphyxia to addon development.
 - **Simpy**: UI design inspiration.
-- **Hydra**: Introduced Asphyxia to Lua.
+- **Hydra**: Introduced Asphyxia to Lua. Original AsphyxiaUI: Dual Spec Switcher, slide-in/out animations, and DataBars.
 - **Safturento**: Helped develop layout ideas.
 - **Smelly**: Suggested the mana bar offset.
 - **Jiberish**: UI design inspiration.
