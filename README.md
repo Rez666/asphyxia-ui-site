@@ -22,6 +22,12 @@ Asphyxia-UI is © 2026 Asphyxia (Rez I.) and is free, community-friendly softwar
 Third-party libraries, fonts and media keep their own licenses, listed in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). Both files are also included in every download.
 
 ## Credits and thanks
+
+### Special Thanks
+
+**Vulgar**: For playtesting Asphyxia-UI, suggesting features, providing feedback on improvements, and helping squash bugs.
+
+### People and inspiration
 Special thanks to **Tukz, Hydra, Elv22, Safturento, Ekst, Munglunch, Simpy and the ElvUI team**.
 
 - **Simpy, Elv22 and Tukz**: for the inspiration and encouragement throughout this addon-development journey.
