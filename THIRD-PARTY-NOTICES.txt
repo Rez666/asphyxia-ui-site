@@ -133,3 +133,10 @@ Data from the WoW Forever Community Data Pack by WowAddons
 (https://wowaddons.gg/data) and its contributors, under CC BY 4.0
 (https://creativecommons.org/licenses/by/4.0/). Filtered, cross-checked
 and rounded for use in Odyssey. See Modules/QuestData/Odyssey-Community-Credits.txt.
+
+
+World Explorer service and flight locations (CC BY 4.0)
+Data from Efficient Games (https://efficient.games), licensed under
+CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Filtered,
+deduplicated, categorized and rounded observations, not verified current
+service availability. See Docs/OdysseyExplorerPOI.md for exact provenance.
