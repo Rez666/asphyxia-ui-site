@@ -27,15 +27,15 @@ Third-party libraries, fonts and media keep their own licenses, listed in [THIRD
 
 ### People and inspiration
 - **Tukz**: TukUI introduced Asphyxia to addon development.
-- **Elv22**: ElvUI introduced Asphyxia to addon development.
-- **Simpy**: UI design inspiration.
 - **Hydra**: Introduced Asphyxia to Lua. Original AsphyxiaUI: Dual Spec Switcher, slide-in/out animations, and DataBars.
+- **Elv22**: ElvUI introduced Asphyxia to addon development.
 - **Safturento**: Helped develop layout ideas.
 - **Smelly**: Suggested the mana bar offset.
+- **Eclípsé**: Designed the [original AsphyxiaUI action-bar toggle system](https://github.com/Asphyxia/Tukui/blob/3c8e581abc23fc8bcd7aa8668affe30e6204be5d/Tukui/modules/actionbars/Toggle.lua#L1-L5), which inspired the current presets’ hover tabs.
+- **Munglunch**: Creator of Supervillain UI, whose comic-book vision pioneered visually transformative UI design and inspired Asphyxia-UI: Supervillain.
+- **Simpy**: UI design inspiration.
 - **Jiberish**: UI design inspiration.
 - **Eltruism**: UI design inspiration.
-- **Munglunch**: Creator of Supervillain UI, whose comic-book vision pioneered visually transformative UI design and inspired Asphyxia-UI: Supervillain.
-- **Eclípsé**: Designed the [original AsphyxiaUI action-bar toggle system](https://github.com/Asphyxia/Tukui/blob/3c8e581abc23fc8bcd7aa8668affe30e6204be5d/Tukui/modules/actionbars/Toggle.lua#L1-L5), which inspired the current presets’ hover tabs.
 - **Ekst and the ElvUI team**: Acknowledged for their work on WoW UI addons.
 - **Library and media authors**: the authors of the included shared libraries, fonts, textures and other credited assets, whose individual notices and terms remain applicable.
 - **Vulgar**: For playtesting Asphyxia-UI, suggesting features, providing feedback on improvements, and helping squash bugs.
