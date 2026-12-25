@@ -34,7 +34,7 @@ Third-party libraries, fonts and media keep their own licenses, listed in [THIRD
 - **Smelly**: Suggested the mana bar offset.
 - **Jiberish**: UI design inspiration.
 - **Eltruism**: UI design inspiration.
-- **Munglunch**: Historical comic UI design inspiration from SupervillainUI. Current status and minimap icon artwork is original to Asphyxia-UI.
+- **Munglunch**: Creator of Supervillain UI, whose comic-book vision pioneered visually transformative UI design and inspired Asphyxia-UI: Supervillain.
 - **Eclípsé**: Designed the [original AsphyxiaUI action-bar toggle system](https://github.com/Asphyxia/Tukui/blob/3c8e581abc23fc8bcd7aa8668affe30e6204be5d/Tukui/modules/actionbars/Toggle.lua#L1-L5), which inspired the current presets’ hover tabs.
 - **Ekst and the ElvUI team**: Acknowledged for their work on WoW UI addons.
 - **Library and media authors**: the authors of the included shared libraries, fonts, textures and other credited assets, whose individual notices and terms remain applicable.
