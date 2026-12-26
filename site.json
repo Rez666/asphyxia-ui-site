@@ -15,10 +15,10 @@
     "headline": "A custom UI for",
     "glitchLine": "WoW Forever.",
     "intro": "Give WoW Forever a darker look with skull artwork, gunmetal panels, and gradient accents. New setups start with Asphyxia (Ambercore) and a matte installer frame with twin emerald-flamed Astro Skulls. Odyssey quest maps, StarVault bags and bank, and raid controls are built in.",
-    "version": "26.1.311-alpha",
+    "version": "26.1.312-alpha",
     "status": "Active development",
-    "commit": "f265c16",
-    "updated": "2026-12-26T06:12:44Z"
+    "commit": "31eb12c",
+    "updated": "2026-12-26T06:27:26Z"
   },
   "download": {
     "url": "https://github.com/Rez666/asphyxia-ui-site/releases/download/asphyxia-latest/Asphyxia-UI.zip"
