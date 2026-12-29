@@ -4,6 +4,7 @@ A dark, neon-lit custom interface for **WoW Forever**: unit frames (Morph, Norm,
 
 - **Website:** https://asphyxia-ui.com
 - **Download:** [Latest Asphyxia-UI installer](https://asphyxia-ui.com/#download)
+- **Comic appearance:** Asphyxia-UI: Supernova, an optional comic-book style with original artwork.
 - **Community and support:** the Asphyxia-UI Discord (link on the website)
 
 ## Install
@@ -32,7 +33,7 @@ Third-party libraries, fonts and media keep their own licenses, listed in [THIRD
 - **Safturento**: Helped develop layout ideas.
 - **Smelly**: Suggested the mana bar offset.
 - **Eclípsé**: Designed the [original AsphyxiaUI action-bar toggle system](https://github.com/Asphyxia/Tukui/blob/3c8e581abc23fc8bcd7aa8668affe30e6204be5d/Tukui/modules/actionbars/Toggle.lua#L1-L5), which inspired the current presets’ hover tabs.
-- **Munglunch**: Creator of Supervillain UI, whose comic-book vision pioneered visually transformative UI design and inspired Asphyxia-UI: Supervillain.
+- **Munglunch**: Creator of Supervillain UI, whose comic-book vision pioneered visually transformative UI design and inspired Asphyxia-UI: Supernova.
 - **Simpy**: UI design inspiration.
 - **Jiberish**: UI design inspiration.
 - **Eltruism**: UI design inspiration.
