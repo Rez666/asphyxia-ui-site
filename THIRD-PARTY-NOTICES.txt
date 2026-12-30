@@ -140,3 +140,12 @@ Data from Efficient Games (https://efficient.games), licensed under
 CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Filtered,
 deduplicated, categorized and rounded observations, not verified current
 service availability. See Docs/OdysseyExplorerPOI.md for exact provenance.
+
+
+SIGNATURE CLASS ICONS (added 2026-12-30)
+
+Pack A Warlock visual reference: Art of Straya Oscura (permission to
+redistribute confirmed by the project owner). This attribution identifies
+the visual reference; it does not imply that the reference artist created
+the final emblem or endorses Asphyxia-UI. The original reference image
+is not included. Other third-party rights and notices remain unchanged.
