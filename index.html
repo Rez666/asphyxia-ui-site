@@ -1037,6 +1037,9 @@ footer.paper-leaf a{color:#4e2853}
 #frames .frame-product-render:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
 @media(max-width:620px){#frames .styles{grid-template-columns:minmax(0,1fr);gap:12px}}
 </style>
+<script data-goatcounter="https://asphyxia-ui.goatcounter.com/count"
+        data-goatcounter-settings='{"no_onload":true,"no_events":true}'
+        async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
@@ -1427,6 +1430,7 @@ footer.paper-leaf a{color:#4e2853}
     <footer class="paper-leaf">
       <span class="paper-end" aria-hidden="true">END OF ISSUE</span>
       <span>&copy; 2026 Asphyxia (Rez I.) · Asphyxia-UI · Free to share, not for sale · For WoW Forever only · alpha build, features may change</span>
+      <span>Download clicks use <a href="https://www.goatcounter.com/help/privacy" rel="noopener noreferrer">privacy-friendly analytics</a> for approximate location and referral statistics.</span>
       <span class="foot-links"><a href="#credits">Credits</a><a id="cfg-foot-discord" hidden>Discord</a><a id="cfg-foot-youtube" hidden>YouTube</a><a id="cfg-foot-patreon" hidden>Patreon</a><a id="cfg-foot-paypal" hidden>PayPal</a><a id="cfg-foot-github" hidden>GitHub</a><a href="https://github.com/Rez666/asphyxia-ui-site/releases/tag/asphyxia-latest">Release notes</a></span>
     </footer>
   </div>
@@ -1762,6 +1766,36 @@ footer.paper-leaf a{color:#4e2853}
     videoVisible = paypalVisible = true;
     refresh();
   }
+})();
+</script>
+<script>
+/* Download-click analytics only. Do not delay navigation or track ordinary pageviews. */
+(function () {
+  function recordDownload(event) {
+    if (!event.isTrusted || event.defaultPrevented ||
+        (event.type === 'click' && event.button !== 0) ||
+        (event.type === 'auxclick' && event.button !== 1)) return;
+    var link = event.target.closest && event.target.closest('a.js-dl');
+    if (!link || !window.goatcounter || typeof window.goatcounter.count !== 'function') return;
+    if (location.hostname !== 'asphyxia-ui.com' && location.hostname !== 'www.asphyxia-ui.com') return;
+    var referrer = '';
+    try {
+      // Keep only the referring origin, never an individual URL path or query.
+      var source = new URL(document.referrer);
+      if (source.protocol === 'https:' || source.protocol === 'http:') referrer = source.origin;
+    } catch (_) {}
+    try {
+      window.goatcounter.count({
+        path: 'installer-download',
+        title: 'Asphyxia-UI download click',
+        event: true,
+        no_session: true,
+        referrer: referrer
+      });
+    } catch (_) { /* Analytics must never interfere with the ZIP link. */ }
+  }
+  document.addEventListener('click', recordDownload);
+  document.addEventListener('auxclick', recordDownload);
 })();
 </script>
 </body>
