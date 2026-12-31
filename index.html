@@ -7,7 +7,13 @@
 <meta property="og:title" content="Asphyxia-UI">
 <meta property="og:description" content="A darker look for WoW Forever, with quest maps, StarVault inventory, raid tools, and more built in.">
 <meta property="og:image" content="img/banner.webp">
-<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}
+/* Original-resolution player and target frame crops, with no resampling. */
+#frames .stage-art{height:auto;aspect-ratio:auto;min-height:224px;display:grid;align-items:center}
+#frames .stage-art .gameplay-frame-link{height:auto;width:100%;max-width:var(--frame-native-width,360px);margin-inline:auto}
+#frames .stage-art img{position:static;transform:none;width:100%;height:auto;max-width:100%;object-fit:contain}
+@media(max-width:620px){#frames .styles{grid-template-columns:minmax(0,1fr)}#frames .stage-art{min-height:0}}
+</style>
 <title>Asphyxia-UI</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1158,7 +1164,7 @@ footer.paper-leaf a{color:#4e2853}
       <p class="sub">Pick a unit frame style in <code style="font-family:var(--f-mono);color:var(--cyan)">/asp</code> &gt; Unit Frames. Use the previews to compare shapes and see where the portraits and power bars sit.</p>
       <div class="styles">
         <article class="style">
-          <div class="stage"><div class="stage-art"><a class="gameplay-frame-link" href="img/frame-asphyxia-gameplay.webp" aria-label="Open full Asphyxia gameplay frame"><img src="img/frame-asphyxia-gameplay.webp" alt="Asphyxia player frame in game, with Astro Skull, cyan blade wings and 3D character portrait" width="1073" height="417" loading="lazy" decoding="async"></a></div></div>
+          <div class="stage"><div class="stage-art"><a class="gameplay-frame-link" style="--frame-native-width:360px" href="img/frame-asphyxia-dec30.webp" aria-label="Open full-size Asphyxia player and target frames"><img src="img/frame-asphyxia-dec30.webp" alt="Asphyxia player and target frames in game, with mirrored Astro Skulls, colorful blade wings, crystal health bars and 3D portraits" width="360" height="224" loading="lazy" decoding="async"></a></div></div>
           <div class="style-copy">
             <div class="tag">STYLE 02 · SIGNATURE</div>
             <h3>Asphyxia</h3><p class="frame-brief">Flaming skull, blade wings and a crystal health bar.</p><details class="frame-details"><summary>Details</summary>
@@ -1170,7 +1176,7 @@ footer.paper-leaf a{color:#4e2853}
           </div>
         </article>
 <article class="style">
-          <div class="stage"><div class="stage-art"><a class="gameplay-frame-link" href="img/frame-vessel-gameplay.webp" aria-label="Open full Vessel gameplay frame"><img src="img/frame-vessel-gameplay.webp" alt="Vessel player frame in game, with 3D character portrait and full-width power bar" width="775" height="254" loading="lazy" decoding="async"></a></div></div>
+          <div class="stage"><div class="stage-art"><a class="gameplay-frame-link" style="--frame-native-width:286px" href="img/frame-vessel-dec30.webp" aria-label="Open full-size Vessel player and target frames"><img src="img/frame-vessel-dec30.webp" alt="Vessel player and target frames in game, with class emblems, full-width power bars and 3D portraits" width="286" height="200" loading="lazy" decoding="async"></a></div></div>
           <div class="style-copy">
             <div class="tag">STYLE 01 · CLASSIC</div>
             <h3>Vessel</h3><p class="frame-brief">A clean portrait with a full-width power bar.</p><details class="frame-details"><summary>Details</summary>
@@ -1182,7 +1188,7 @@ footer.paper-leaf a{color:#4e2853}
           </div>
         </article>
 <article class="style">
-          <div class="stage"><div class="stage-art"><a class="gameplay-frame-link" href="img/frame-eclipse-gameplay.webp" aria-label="Open full Eclipse gameplay frame"><img src="img/frame-eclipse-gameplay.webp" alt="Eclipse player frame in game, with angled level accents, Solar Rail trim and inset power bar" width="778" height="268" loading="lazy" decoding="async"></a></div></div>
+          <div class="stage"><div class="stage-art"><a class="gameplay-frame-link" style="--frame-native-width:286px" href="img/frame-eclipse-dec30.webp" aria-label="Open full-size Eclipse player and target frames"><img src="img/frame-eclipse-dec30.webp" alt="Eclipse player and target frames in game, with angular level accents, rectangular rails and inset power bars" width="286" height="200" loading="lazy" decoding="async"></a></div></div>
           <div class="style-copy">
             <div class="tag">STYLE 03 · CLEAN</div>
             <h3>Eclipse</h3><p class="frame-brief">Rectangular rails and a tucked-in power bar.</p><details class="frame-details"><summary>Details</summary>
@@ -1194,7 +1200,7 @@ footer.paper-leaf a{color:#4e2853}
           </div>
         </article>
 <article class="style">
-          <div class="stage"><div class="stage-art"><a class="gameplay-frame-link" href="img/frame-darkmatter-gameplay.webp" aria-label="Open full Dark Matter gameplay frame"><img src="img/frame-darkmatter-gameplay.webp" alt="Dark Matter player frame in game, with circular mana ring, angled level accents and 3D portrait" width="1212" height="348" loading="lazy" decoding="async"></a></div></div>
+          <div class="stage"><div class="stage-art"><a class="gameplay-frame-link" style="--frame-native-width:306px" href="img/frame-darkmatter-dec30.webp" aria-label="Open full-size Dark Matter player and target frames"><img src="img/frame-darkmatter-dec30.webp" alt="Dark Matter player and target frames in game, with circular power rings, 3D portraits and angular level accents" width="306" height="212" loading="lazy" decoding="async"></a></div></div>
           <div class="style-copy">
             <div class="tag">STYLE 04 · ALPHA</div>
             <h3>Dark Matter</h3><p class="frame-brief">A circular power ring sits beside the portrait.</p><details class="frame-details"><summary>Details</summary>
@@ -1206,7 +1212,7 @@ footer.paper-leaf a{color:#4e2853}
           </div>
         </article>
       </div>
-      <p class="note">All four unit frames are real in-game captures from the Asphyxia-UI showcase video. Click a frame to see the full-size capture.</p>
+      <p class="note">Each card shows the player (top) and target (bottom), cropped directly from in-game WoW Forever screenshots with no artwork retouching. Click a card to view the full-size pair.</p>
     </section>
 
     <section id="asphyxia-supernova" class="paper-leaf" aria-labelledby="supernova">
