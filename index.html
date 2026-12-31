@@ -1898,11 +1898,31 @@ footer.paper-leaf a{color:#4e2853}
    if(!Array.isArray(rows)||rows.length>300)return;
    var paths=Array.from(get(mapId).querySelectorAll('[data-region]'));
    var names=new Set(paths.map(function(p){return p.getAttribute('data-region');}));
-   var seen=new Set();
-   var valid=rows.filter(function(r){
-    if(!r||typeof r.name!=='string'||!names.has(r.name)||seen.has(r.name)||!number(r.count)||r.count<5)return false;
-    seen.add(r.name);return true;
-   }).sort(function(a,b){return b.count-a.count||a.name.localeCompare(b.name);});
+   // ISO English names are allowed in the text list even if this map scale has no outline.
+   var world=mapId==='da-world',countryNames=new Set(),aliases=new Map([
+    ['United States','United States of America'],['Congo - Kinshasa','Dem. Rep. Congo'],
+    ['Democratic Republic of the Congo','Dem. Rep. Congo'],['Congo - Brazzaville','Congo'],
+    ['Bosnia & Herzegovina','Bosnia and Herz.'],['Bosnia and Herzegovina','Bosnia and Herz.'],
+    ['North Macedonia','Macedonia'],['Equatorial Guinea','Eq. Guinea'],['Ivory Coast',"Côte d'Ivoire"],
+    ['Palestinian Territories','Palestine'],['Czech Republic','Czechia']
+   ]);
+   if(world){
+    try {
+     var labels=new Intl.DisplayNames(['en'],{type:'region',fallback:'none'});
+     var iso='AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW';
+     iso.split(' ').forEach(function(code){var label=labels.of(code);if(label)countryNames.add(label);});
+    } catch (_) { /* The mapped names still work on older browsers. */ }
+   }
+   var seen=new Set(),valid=[];
+   rows.forEach(function(r){
+    if(!r||typeof r.name!=='string'||!number(r.count)||r.count<5)return;
+    var key=world?(aliases.get(r.name)||r.name):r.name;
+    var mapped=names.has(key);
+    if((!mapped&&!(world&&countryNames.has(r.name)))||seen.has(key))return;
+    seen.add(key);
+    valid.push({name:key,label:key==='United States of America'?'United States':r.name,count:r.count,mapped:mapped});
+   });
+   valid.sort(function(a,b){return b.count-a.count||a.label.localeCompare(b.label);});
    if(!valid.length)return;
    var byName=new Map(valid.map(function(r){return [r.name,r.count];}));
    paths.forEach(function(p){
@@ -1914,7 +1934,7 @@ footer.paper-leaf a{color:#4e2853}
    var list=get(listId);
    valid.forEach(function(r){
     var li=document.createElement('li'),count=document.createElement('strong');
-    li.appendChild(document.createTextNode(r.name));count.textContent=format(r.count);li.appendChild(count);list.appendChild(li);
+    li.appendChild(document.createTextNode(r.label+(r.mapped?'':' (map outline unavailable)')));count.textContent=format(r.count);li.appendChild(count);list.appendChild(li);
    });
    list.hidden=false;get(emptyId).hidden=true;
    get(statusId).textContent='Recorded region totals';
