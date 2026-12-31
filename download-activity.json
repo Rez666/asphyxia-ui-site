@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "github": {
+    "total": 457,
+    "releases": 202,
+    "from": "2026-12-07",
+    "asOf": "2026-12-31"
+  },
+  "website": {
+    "from": "2026-12-31",
+    "asOf": "2026-12-31",
+    "clicks": null,
+    "countries": [],
+    "states": []
+  }
+}
