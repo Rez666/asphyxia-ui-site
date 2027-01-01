@@ -60,6 +60,9 @@ def stamp_installer(original, output, expected_commit, source_version, version):
 
 
 def publish():
+    if json.loads(Path("download-policy.json").read_text()).get("access") != "public":
+        print("Public installer publication is disabled.")
+        return
     repo = os.environ["GITHUB_REPOSITORY"]
     upstream = json.loads(Path("site.json").read_text())["hero"]
     short, base = upstream["commit"], upstream["version"]

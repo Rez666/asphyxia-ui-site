@@ -6,6 +6,10 @@ on:
     branches: [main]
     paths:
       - site.json
+      - download-policy.json
+      - scripts/close_alpha.py
+      - index.html
+      - build.json
       - scripts/publish_alpha.py
       - .github/workflows/public-alpha.yml
 
@@ -26,6 +30,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: Restrict private alpha installer releases
+        run: python3 scripts/close_alpha.py
       - name: Number and publish the validated installer
         run: python3 scripts/publish_alpha.py
       - name: Publish the matching download and build information

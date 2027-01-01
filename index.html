@@ -1475,12 +1475,13 @@ footer.paper-leaf a{color:#4e2853}
   <path d="M15 36h18l3 4H12z" fill="#494761" stroke="#d5b6e1" stroke-width="1.25" stroke-linejoin="round"/>
   <path d="M19 39h10" stroke="#85e3ed" stroke-width="1.2" stroke-linecap="round"/>
 </svg></h2>
-          <a class="download-button console-button js-dl" href="https://github.com/Rez666/asphyxia-ui-site/releases/download/asphyxia-latest/Asphyxia-UI.zip">
+          <a class="download-button console-button" href="#private-testing" aria-describedby="private-testing">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 2v13m-6-6 6 6 6-6M3 14v7h18v-7"/>
           </svg>
-          <span>Download Asphyxia-UI</span>
+          <span>Download Asphyxia-UI · Invite Only</span>
         </a>
+          <p id="private-testing" style="color:#cbd1de;margin:12px 0 0;line-height:1.5">Private alpha testing is by invitation only. Public downloads are not available yet.</p>
         </section>
       </div>
 <section class="da" id="download-activity" aria-labelledby="da-heading">
@@ -1505,7 +1506,7 @@ footer.paper-leaf a{color:#4e2853}
       <span class="paper-end" aria-hidden="true">END OF ISSUE</span>
       <span>&copy; 2026 Asphyxia (Rez I.) · Asphyxia-UI · Free to share, not for sale · For WoW Forever only · alpha build, features may change</span>
       <span>Download clicks use <a href="https://www.goatcounter.com/help/privacy" rel="noopener noreferrer">privacy-friendly analytics</a> for approximate location and referral statistics.</span>
-      <span class="foot-links"><a href="#credits">Credits</a><a id="cfg-foot-discord" hidden>Discord</a><a id="cfg-foot-youtube" hidden>YouTube</a><a id="cfg-foot-patreon" hidden>Patreon</a><a id="cfg-foot-paypal" hidden>PayPal</a><a id="cfg-foot-github" hidden>GitHub</a><a href="https://github.com/Rez666/asphyxia-ui-site/releases/tag/asphyxia-latest">Release notes</a></span>
+      <span class="foot-links"><a href="#credits">Credits</a><a id="cfg-foot-discord" hidden>Discord</a><a id="cfg-foot-youtube" hidden>YouTube</a><a id="cfg-foot-patreon" hidden>Patreon</a><a id="cfg-foot-paypal" hidden>PayPal</a><a id="cfg-foot-github" hidden>GitHub</a><span>Private alpha</span></span>
     </footer>
   </div>
 </main>
@@ -1638,7 +1639,7 @@ footer.paper-leaf a{color:#4e2853}
   function applyBuild(build){
     if(!build||typeof build.version!=='string'||!build.version.trim()||
        typeof build.commit!=='string'||!/^[a-f0-9]{7,40}$/i.test(build.commit)||
-       typeof build.updated!=='string'||!url(build.download))return;
+       typeof build.updated!=='string')return;
     var date=new Date(build.updated);
     if(!Number.isFinite(date.getTime()))return;
     var version=build.version.trim();
@@ -1646,7 +1647,7 @@ footer.paper-leaf a{color:#4e2853}
     $('download-version').textContent=version;
     $('fx-build').textContent=version.toUpperCase();
     $('cfg-commit').textContent=build.commit.slice(0,7);
-    document.querySelectorAll('.js-dl').forEach(function(a){a.href=build.download});
+    // Installer access is controlled separately; metadata must not create a public download link.
     updatedAt=date;
     $('cfg-updated').dateTime=date.toISOString();
     renderUpdateTime();
@@ -1668,7 +1669,7 @@ footer.paper-leaf a{color:#4e2853}
     text('cfg-headline',h.headline);
     if(typeof h.glitchLine==='string'&&h.glitchLine.trim()){$('cfg-glitch').textContent=h.glitchLine.trim();$('cfg-glitch').setAttribute('data-text',h.glitchLine.trim())}
     text('cfg-intro',h.intro);text('cfg-status',h.status);
-    var dl=url(d.url);if(dl&&!updatedAt)document.querySelectorAll('.js-dl').forEach(function(a){a.href=dl});
+    // No installer URL may be restored by the public showcase settings.
     ['discord','youtube','patreon','paypal','github'].forEach(function(k){var u=url(l[k]);if(!u)return;
       [$('cfg-'+k),$('cfg-foot-'+k),$('cfg-nav-'+k)].forEach(function(a){if(a){a.href=u;a.rel='noopener';a.target='_blank';a.hidden=false}})});
     $('cfg-paypal-card').hidden=$('cfg-paypal').hidden;
